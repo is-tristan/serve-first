@@ -1,0 +1,329 @@
+{
+    "redirects": [
+        {
+            "source": "/serve-first-attends-alphega-pharmacy-uk-elevate-2025-convention",
+            "destination": "/resources/media",
+            "permanent": true
+        },
+        {
+            "source": "/tag/mobile",
+            "destination": "/",
+            "permanent": true
+        },
+        {
+            "source": "/wellness-brand-playbook-standing-out-in-a-crowded-market",
+            "destination": "/resources/blog/brand-protection-playbook-for-franchisors",
+            "permanent": true
+        },
+        {
+            "source": "/reach-us",
+            "destination": "/company/contact-us",
+            "permanent": true
+        },
+        {
+            "source": "/brand-protection-playbook-for-franchisors-2",
+            "destination": "/resources/blog/how-hospitality-brands-win-gen-z-loyalty",
+            "permanent": true
+        },
+        {
+            "source": "/get-in-touch",
+            "destination": "/company/contact-us",
+            "permanent": true
+        },
+        {
+            "source": "/franchise-audits",
+            "destination": "/solutions/by-industry/retail",
+            "permanent": true
+        },
+        {
+            "source": "/ai-customer-experience-software-platform-serve-first-2",
+            "destination": "/what-does-serve-first-do",
+            "permanent": true
+        },
+        {
+            "source": "/ai-customer-experience-software-platform-serve-first-weblator",
+            "destination": "/what-does-serve-first-do",
+            "permanent": true
+        },
+        {
+            "source": "/why-feedback-blind-spots-cost-more-than-you-think-2",
+            "destination": "/resources/blog/bridging-the-customer-experience-digital-store-gap",
+            "permanent": true
+        },
+        {
+            "source": "/bridging-the-digital-store-customer-experience-gap",
+            "destination": "/resources/blog/how-to-reduce-staff-turnover-in-the-hospitality-industry",
+            "permanent": true
+        },
+        {
+            "source": "/how-to-reduce-staff-turnover-in-the-hospitality-industry-2",
+            "destination": "/resources/blog/consistency-at-scale-how-uk-fb-chains-deliver-unified-experiences",
+            "permanent": true
+        },
+        {
+            "source": "/serve-first-page",
+            "destination": "/lp-terminals",
+            "permanent": true
+        },
+        {
+            "source": "/how-to-reduce-staff-turnover-in-the-hospitality-industry",
+            "destination": "/resources/blog/how-to-reduce-staff-turnover-in-the-hospitality-industry",
+            "permanent": true
+        },
+        {
+            "source": "/bridging-the-customer-experience-digital-store-gap",
+            "destination": "/resources/blog/bridging-the-customer-experience-digital-store-gap",
+            "permanent": true
+        },
+        {
+            "source": "/martyns-law-your-roadmap-to-readiness",
+            "destination": "/resources/blog/martyns-law-your-roadmap-to-readiness",
+            "permanent": true
+        },
+        {
+            "source": "/how-hospitality-brands-win-gen-z-loyalty",
+            "destination": "/resources/blog/how-hospitality-brands-win-gen-z-loyalty",
+            "permanent": true
+        },
+        {
+            "source": "/brand-protection-playbook-for-franchisors",
+            "destination": "/resources/blog/brand-protection-playbook-for-franchisors",
+            "permanent": true
+        },
+        {
+            "source": "/why-feedback-blind-spots-cost-more-than-you-think",
+            "destination": "/resources/blog/why-feedback-blind-spots-cost-more-than-you-think",
+            "permanent": true
+        },
+        {
+            "source": "/why-retail-loyalty-schemes-fail-and-what-cfos-know-that-others-dont",
+            "destination": "/resources/blog/why-retail-loyalty-schemes-fail-and-what-cfos-know-that-others-dont",
+            "permanent": true
+        },
+        {
+            "source": "/ai-with-empathy-rethinking-the-future-of-customer-experience",
+            "destination": "/resources/blog/why-retail-loyalty-schemes-fail-and-what-cfos-know-that-others-dont",
+            "permanent": true
+        },
+        {
+            "source": "/consistency-at-scale-how-uk-fb-chains-deliver-unified-experiences",
+            "destination": "/resources/blog/consistency-at-scale-how-uk-fb-chains-deliver-unified-experiences",
+            "permanent": true
+        },
+        {
+            "source": "/from-blind-spots-to-insights-multi-site-fm-management",
+            "destination": "/resources/blog/from-blind-spots-to-insights-multi-site-fm-management",
+            "permanent": true
+        },
+        {
+            "source": "/the-no-fluff-guide-to-improving-csat-and-keeping-it-high",
+            "destination": "/resources/blog/the-no-fluff-guide-to-improving-csat-and-keeping-it-high",
+            "permanent": true
+        },
+        {
+            "source": "/the-human-ai-balance",
+            "destination": "/resources/blog/the-human-ai-balance",
+            "permanent": true
+        },
+        {
+            "source": "/event-safety-management-what-operators-need-to-know",
+            "destination": "/resources/blog/event-safety-management-what-operators-need-to-know",
+            "permanent": true
+        },
+        {
+            "source": "/the-cx-data-gap-why-listening-isnt-enough-anymore",
+            "destination": "/resources/blog/the-cx-data-gap-why-listening-isnt-enough-anymore",
+            "permanent": true
+        },
+        {
+            "source": "/customer-insights-blind-spots-brands-miss",
+            "destination": "/resources/blog/customer-insights-blind-spots-brands-miss",
+            "permanent": true
+        },
+        {
+            "source": "/are-your-kitchen-teams-passing-audits-or-actually-working-safely",
+            "destination": "/resources/blog/are-your-kitchen-teams-passing-audits-or-actually-working-safely",
+            "permanent": true
+        },
+        {
+            "source": "/privacy-policy",
+            "destination": "/legal/privacy-policy",
+            "permanent": true
+        },
+        {
+            "source": "/cookies-policy",
+            "destination": "/legal/cookie-policy",
+            "permanent": true
+        },
+        {
+            "source": "/contact-us",
+            "destination": "/company/contact-us",
+            "permanent": true
+        },
+        {
+            "source": "/blog",
+            "destination": "/resources/blog",
+            "permanent": true
+        },
+        {
+            "source": "/feedback-terminals",
+            "destination": "/products/customer-experience/feedback-terminals",
+            "permanent": true
+        },
+        {
+            "source": "/mystery-shopping",
+            "destination": "/products/customer-experience/mystery-shopping",
+            "permanent": true
+        },
+        {
+            "source": "/helpdesk",
+            "destination": "/products/operational-excellence/helpdesk",
+            "permanent": true
+        },
+        {
+            "source": "/audit-solutions",
+            "destination": "/products/operational-excellence/audits",
+            "permanent": true
+        },
+        {
+            "source": "/client-connect",
+            "destination": "/products/customer-experience/client-connect",
+            "permanent": true
+        },
+        {
+            "source": "/customer-feedback-terminals",
+            "destination": "/products/customer-experience/feedback-terminals",
+            "permanent": true
+        },
+        {
+            "source": "/customer-feedback-smiley-face-scale",
+            "destination": "/products/customer-experience/feedback-terminals",
+            "permanent": true
+        },
+        {
+            "source": "/hospitality",
+            "destination": "/solutions/by-industry/leisure-and-hospitality",
+            "permanent": true
+        },
+        {
+            "source": "/retail",
+            "destination": "/solutions/by-industry/retail",
+            "permanent": true
+        },
+        {
+            "source": "/facilities-management",
+            "destination": "/solutions/by-industry/facilities-management",
+            "permanent": true
+        },
+        {
+            "source": "/health-wellness",
+            "destination": "/solutions/by-industry/healthcare",
+            "permanent": true
+        },
+        {
+            "source": "/customer-feedback",
+            "destination": "/products/customer-experience/survey",
+            "permanent": true
+        },
+        {
+            "source": "/customer-feedback-software",
+            "destination": "/products/customer-experience/survey",
+            "permanent": true
+        },
+        {
+            "source": "/customer-insights",
+            "destination": "/products/customer-experience/feedback-terminals",
+            "permanent": true
+        },
+        {
+            "source": "/retail-analytics-customer-journey-mapping-serve-first",
+            "destination": "/solutions/by-industry/retail",
+            "permanent": true
+        },
+        {
+            "source": "/franchise-businesses",
+            "destination": "/solutions/by-industry/retail",
+            "permanent": true
+        },
+        {
+            "source": "/asset-management",
+            "destination": "/resources/media",
+            "permanent": true
+        },
+        {
+            "source": "/serve-first-alphega-elevate-2025",
+            "destination": "/resources/media",
+            "permanent": true
+        },
+        {
+            "source": "/serve-first-secures-4-6m-in-funding",
+            "destination": "/resources/media",
+            "permanent": true
+        },
+        {
+            "source": "/united-outcomes-and-serve-first",
+            "destination": "/resources/media",
+            "permanent": true
+        },
+        {
+            "source": "/news",
+            "destination": "/resources/media",
+            "permanent": true
+        },
+        {
+            "source": "/service-supply-agreement",
+            "destination": "/",
+            "permanent": true
+        },
+        {
+            "source": "/become-a-mystery-shopper",
+            "destination": "https://mysteryshopping.servefirst.ai/",
+            "permanent": true
+        },
+        {
+            "source": "/thank-you",
+            "destination": "/",
+            "permanent": true
+        },
+        {
+            "source": "/category/business",
+            "destination": "/resources/blog",
+            "permanent": true
+        },
+        {
+            "source": "/category/uncategorized",
+            "destination": "/resources/blog",
+            "permanent": true
+        },
+        {
+            "source": "/author/conrad",
+            "destination": "/resources/blog",
+            "permanent": true
+        },
+        {
+            "source": "/author/jackservefirst-co-uk",
+            "destination": "/resources/blog",
+            "permanent": true
+        },
+        {
+            "source": "/tag/:path*",
+            "destination": "/resources/blog",
+            "permanent": true
+        },
+        {
+            "source": "/category/:path*",
+            "destination": "/resources/blog",
+            "permanent": true
+        },
+        {
+            "source": "/author/:path*",
+            "destination": "/resources/blog",
+            "permanent": true
+        },
+        {
+            "source": "/news/:path*",
+            "destination": "/resources/media",
+            "permanent": true
+        }
+    ]
+}
