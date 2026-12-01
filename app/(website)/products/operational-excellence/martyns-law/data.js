@@ -238,30 +238,3 @@ export const contentGridData2 = [
     },
 ]
 
-
-export const faqData = [
-    {
-        question: "What is Martyn's Law compliance software?",
-        answer: "It turns your obligations under Martyn's Law, the Terrorism (Protection of Premises) Act 2025, into structured checklists, training records and evidence capture, with audit trails per venue. Serve First documents readiness as you go, so duty of care is evidenced rather than assumed."
-    },
-    {
-        question: "What does Martyn's Law require, and who does it apply to?",
-        answer: "It applies to qualifying premises and events expecting 200+ people. Standard-tier locations (200 to 799) put public protection procedures in place and notify the Security Industry Authority. Enhanced-tier locations (800 or more) also document protective measures. Serve First turns each duty into a guided checklist with evidence captured."
-    },
-    {
-        question: "When does Martyn's Law come into force?",
-        answer: "It received Royal Assent in April 2025, with an implementation period of at least 24 months, so enforcement is expected no earlier than 2027. That lead-in is time to get ready, and Serve First helps you build the procedures, training records and evidence now, so you can show readiness when the duties take effect."
-    },
-    {
-        question: "Can we demonstrate readiness on request?",
-        answer: "Yes. Audit trails show exactly what was done and when, per venue, so you can demonstrate Martyn's Law readiness on request rather than scrambling to assemble proof."
-    },
-    {
-        question: "Does it keep training records per location?",
-        answer: "Yes. Staff training records are kept per venue, so you can show who was trained, on what and when, across every location you run."
-    },
-    {
-        question: "Does it work across multiple venues?",
-        answer: "Serve First is built for multi-location operations. Every venue reports into one operating picture, so you can see readiness and compliance across them all and fix what is outstanding."
-    }
-]

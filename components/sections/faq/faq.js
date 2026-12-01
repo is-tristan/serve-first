@@ -57,7 +57,7 @@ export default function Faq({
 
                         {data.map((item, index) => (
 
-                            <FaqItem key={index} index={index} item={item} />
+                            <FaqItem key={item._key || index} index={index} item={item} />
 
                         ))}
 

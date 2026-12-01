@@ -37,5 +37,13 @@ export const postSeoField = defineField({
             ],
             validation: (rule) => rule.unique(),
         }),
+        // Hides the page from search engines and the auto-generated sitemap
+        defineField({
+            name: "noIndex",
+            title: "Hide from search engines",
+            type: "boolean",
+            description: "Removes this page from the sitemap and tells search engines not to index it.",
+            initialValue: false,
+        }),
     ],
 })

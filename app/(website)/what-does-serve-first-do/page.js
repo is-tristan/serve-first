@@ -6,19 +6,17 @@ import ChallengeFrame from "@/components/sections/challenge-frame/challenge-fram
 import EvaSpotlight from "@/components/sections/eva-spotlight/eva-spotlight";
 import ModuleStats from "@/components/sections/module-stats/module-stats";
 import CtaBannerOne from "@/components/sections/cta-banners/cta-banner-1";
-import Faq from "@/components/sections/faq/faq";
+import FaqFromPath from "@/components/sections/faq/faq-from-path";
 
 // Data
 import {
     platformStoryData,
     featureListData,
     challengeFrameData,
-    moduleStatsData,
-    faqData
+    moduleStatsData
 } from "./data";
 
 import { getPageMetadata } from "@/seo/seo-map-data";
-
 
 export async function generateMetadata() {
     return getPageMetadata("/what-does-serve-first-do");
@@ -98,11 +96,11 @@ export default function WhatDoesServeFirstDo() {
                 description="Book a personalized demo and we'll show you how the platform works with your locations, your data and your team."
             />
 
-            <Faq
+            <FaqFromPath
+                path="/what-does-serve-first-do"
                 eyebrow="Common questions"
                 title="What Serve First does<span class='colorPrimary'>,</span> answered"
                 description={null}
-                data={faqData}
                 button={
                     {
                         text: "Request a demo",

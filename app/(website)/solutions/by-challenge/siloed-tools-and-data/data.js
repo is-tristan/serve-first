@@ -178,29 +178,3 @@ export const moduleStatsData = [
     }
 ]
 
-export const faqData = [
-    {
-        question: "How do you connect siloed data sources?",
-        answer: "Serve First captures customer and operational signals, feedback, audits, tickets and reviews, into one connected platform, so they are joined at the source rather than stitched together in spreadsheets afterward. Every location reports into the same operating picture."
-    },
-    {
-        question: "What does one operating picture mean?",
-        answer: "It means customer experience and operational performance sit in one view, by location, so a drop in satisfaction and the standard behind it appear side by side. Everyone works from the same truth instead of arguing about whose export is right."
-    },
-    {
-        question: "Can EVA answer questions across all the data?",
-        answer: "Yes. EVA reads across your signals and answers in plain language, so you can ask how a region is doing or which locations are slipping and get the answer with the cause behind it, in seconds."
-    },
-    {
-        question: "How is this different from a reporting tool?",
-        answer: "A reporting tool stops at the chart. Serve First is a system of action: every insight routes into a task with an owner and proof of completion, so the single view leads to a fix rather than another report."
-    },
-    {
-        question: "What is a single view of operations?",
-        answer: "It's one operating picture that brings customer and operational signals together by location, so feedback, audits, tickets and reviews sit in the same place. Everyone works from the same source rather than exporting from separate tools and reconciling by hand."
-    },
-    {
-        question: "Do we have to replace our existing tools?",
-        answer: "Serve First brings the signals that matter into one operating picture so teams work from a single view. Where it replaces overlapping point tools that is a saving, but the goal is one connected place to see and resolve, not another silo."
-    }
-]

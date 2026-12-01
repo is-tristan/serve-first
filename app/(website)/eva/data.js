@@ -119,29 +119,3 @@ export const howItWorksData = [
     },
 ]
 
-export const faqData = [
-    {
-        question: "What is EVA?",
-        answer: "EVA is the AI analyst inside Serve First. You ask in plain language and EVA reads your results across every location, explains what is happening and points to the next actions for your role, so you leave with a plan rather than just a number."
-    },
-    {
-        question: "What can I ask EVA?",
-        answer: "Ask the way you would ask a colleague: how a region is doing, which locations are slipping, what your NPS or survey results show, or how a procedure should be followed. EVA answers from your live data and from the Knowledge Base you have uploaded."
-    },
-    {
-        question: "Where do EVA's answers come from?",
-        answer: "From your own data and your own documents. EVA reads your live results, NPS, locations, surveys, users and activity, and your uploaded procedures, and shows the source documents behind a Knowledge Base answer, so you can see what it is based on."
-    },
-    {
-        question: "Does EVA just give numbers, or tell me what to do?",
-        answer: "Both. EVA explains what is happening, then points to the next actions that matter to your role. It recommends; your team decides what to assign and to whom, so you stay in control of the work."
-    },
-    {
-        question: "Is EVA accurate and can I trust the answers?",
-        answer: "EVA answers from your data and your documents rather than guessing, and Knowledge Base answers come with the source shown, so you can check the basis of any reply. It is built to do more over time as the platform grows."
-    },
-    {
-        question: "Does EVA work across all our locations?",
-        answer: "Yes. EVA reads your results across every location, so you can ask about one location, a region or your whole business and get an answer with the context of what you are viewing already applied."
-    }
-]

@@ -265,30 +265,3 @@ export const contentGridData2 = [
     },
 ]
 
-
-export const faqData = [
-    {
-        question: "What is online review monitoring?",
-        answer: "Online review monitoring gathers reviews from across platforms into one place, scores them and flags the ones that need attention. Serve First goes further, turning repeat complaints into tasks, so a review leads to a fix rather than just a notification."
-    },
-    {
-        question: "Which review platforms does it cover?",
-        answer: "Reviews from across your locations and platforms are brought into one feed and grouped by location, so you track every location's reputation in one place rather than logging into each platform separately."
-    },
-    {
-        question: "How fast can we respond to a negative review?",
-        answer: "Negative reviews are flagged the moment they appear and routed to the right manager, who can respond from within Serve First, so you reply while the response still changes the outcome."
-    },
-    {
-        question: "Can we see the themes behind our rating?",
-        answer: "Yes. Reviews are scored for sentiment and recurring themes are surfaced, so you can see what is driving your rating and fix the cause rather than reacting review by review."
-    },
-    {
-        question: "Does review feedback connect to operations?",
-        answer: "Yes. Because monitoring sits in the same platform as tasks and audits, a recurring complaint becomes a tracked corrective action, so the same issue stops coming back."
-    },
-    {
-        question: "Does it work across multiple locations?",
-        answer: "Serve First is built for multi-location operations. Every location's reviews roll up into one operating picture, so you can compare locations, spot the ones slipping and fix them, however many you run."
-    }
-]

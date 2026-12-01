@@ -128,7 +128,6 @@ export const moduleStatsData = [
     }
 ]
 
-
 export const contentGridData = [
     {
         title: "Inconsistent standards",
@@ -168,29 +167,3 @@ export const contentGridData = [
     },
 ]
 
-export const faqData = [
-    {
-        question: "What is venue safety software?",
-        answer: "Venue safety software helps venues and events run safety and readiness checks, capture issues and document compliance across every event. Serve First ties each check to proof of completion in one operating picture, so duties are met and documented rather than assumed on a busy night."
-    },
-    {
-        question: "How does it help with Martyn's Law?",
-        answer: "Serve First turns your Martyn's Law duties into structured checklists run at every venue, captures the evidence as the work is done and keeps an audit trail, so you can demonstrate your protection measures on request."
-    },
-    {
-        question: "Can it handle issues during a live event?",
-        answer: "Yes. Helpdesk logs issues as they happen and Task management routes them to the right person to resolve, all tracked in one place, so problems during the event are handled and recorded rather than lost."
-    },
-    {
-        question: "Does it work across multiple venues?",
-        answer: "Serve First is built for multi-location operations. Every venue and event reports into one operating picture, so you can see readiness and compliance across them all and fix things where they are needed."
-    },
-    {
-        question: "How does it help keep guests and crowds safe?",
-        answer: "Safety and readiness checks run before and during each event, with issues logged and routed to be resolved during the event, all tracked to proof of completion, so risks are caught and handled rather than missed in the rush."
-    },
-    {
-        question: "Can it document compliance after an event?",
-        answer: "Yes. Every check and corrective action is captured with timestamps and sign-offs, so after an event you have a complete audit trail showing what was checked, what was found and how it was resolved, ready on request."
-    }
-]

@@ -84,6 +84,50 @@ export async function getPageHeadings() {
     return data
 }
 
+const pageFaqProjection = /* groq */ `
+    _key,
+    question,
+    answer
+`
+
+export const pageFaqQuery = defineQuery(/* groq */ `
+    *[_type == "pageSeo" && path == $path][0]{
+        faq[] {
+            ${pageFaqProjection}
+        }
+    }
+`)
+
+export async function getPageFaq(path) {
+    const { data } = await sanityFetch({
+        query: pageFaqQuery,
+        params: { path },
+    })
+
+    return data?.faq?.filter((item) => item?.question && item?.answer) || []
+}
+
+export const pageFaqsQuery = defineQuery(/* groq */ `
+    *[_type == "pageSeo" && defined(path) && count(faq[defined(question) && question != "" && defined(answer) && answer != ""]) > 0]{
+        path,
+        faq[] {
+            ${pageFaqProjection}
+        }
+    }
+`)
+
+export async function getPageFaqs() {
+    const { data } = await sanityFetch({
+        query: pageFaqsQuery,
+        stega: false,
+    })
+
+    return (data || []).map((page) => ({
+        path: page.path,
+        faq: (page.faq || []).filter((item) => item?.question && item?.answer),
+    }))
+}
+
 export const blogsQuery = defineQuery(/* groq */ `
     *[_type == "blog" && defined(slug.current)] | order(publishedAt desc) [0...3] {
         _id,
@@ -243,7 +287,8 @@ export const blogBySlugQuery = defineQuery(/* groq */ `
         },
         seo {
             title,
-            description
+            description,
+            noIndex
         },
         "more": *[
             _type == "blog" &&
@@ -380,7 +425,8 @@ export const mediaBySlugQuery = defineQuery(/* groq */ `
         },
         seo {
             title,
-            description
+            description,
+            noIndex
         },
         "more": *[
             _type == "media" &&

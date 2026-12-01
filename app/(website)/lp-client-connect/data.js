@@ -120,22 +120,3 @@ export const lpFeaturedListData2 = [
     }
 ]
 
-
-export const faqData = [
-    {
-        question: "Do we need to use Serve First already?",
-        answer: "No. Client Connect works on its own. If you do use Serve First, client feedback sits right next to your audits and tickets."
-    },
-    {
-        question: "Who runs it?",
-        answer: "Your account managers. No specialist, no separate CX team."
-    },
-    {
-        question: "Does it replace our QBRs?",
-        answer: "It supports them. Run formal QBRs, plus monthly check-ins and post-meeting pulses, from the same place."
-    },
-    {
-        question: "What do our clients actually receive?",
-        answer: "Get a short demo to see how Client Connect gets answers from the people who decide your contracts."
-    }
-]

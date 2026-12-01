@@ -180,33 +180,3 @@ export const moduleStatsData = [
     }
 ]
 
-export const faqData = [
-    {
-        question: "How do you turn data into action?",
-        answer: "By making the action the unit of work, not the report. When a signal needs attention, Serve First turns it into a task with an owner, a due date and proof of completion, so the path from insight to fix is built into the platform rather than left to follow-up emails."
-    },
-    {
-        question: "What does closing the loop mean?",
-        answer: "It means an issue is captured, resolved and verified, with the customer or location outcome recorded at the end. Nothing is closed on paper alone: the loop ends when the fix is verified, not when the report is filed."
-    },
-    {
-        question: "Can EVA answer questions across all the data?",
-        answer: "Yes. EVA reads across your signals and answers in plain language, so you can ask how a region is doing or which locations are slipping and get the answer with the cause behind it, in seconds."
-    },
-    {
-        question: "Who decides what the next action is?",
-        answer: "Failed checks raise corrective tasks automatically against your standards, and EVA recommends the next actions with the reason behind them, shaped by role. Your team stays in control of what is assigned and to whom."
-    },
-    {
-        question: "How is this different from a BI dashboard?",
-        answer: "A dashboard shows you the problem and stops. Serve First is a system of action: the same signal that draws the chart also raises the task, routes it to an owner and tracks it to proof of completion, so the chart and the fix are never separated."
-    },
-    {
-        question: "What is a system of action?",
-        answer: "A system of action doesn't stop at showing you the data. Every signal becomes the next action, routed to an owner with a due date and tracked to proof of completion, so insight reliably ends in a fix rather than sitting in a report."
-    },
-    {
-        question: "How does it fit with our existing dashboards?",
-        answer: "Serve First gives you the operating picture and, crucially, turns what it shows into routed, tracked action. Where you keep other dashboards, it adds the missing step: the fix, owned and documented, rather than another view to read."
-    }
-]

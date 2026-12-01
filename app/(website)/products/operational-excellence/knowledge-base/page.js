@@ -1,5 +1,6 @@
 // React
-import { Suspense } from "react";
+import {
+    Suspense } from "react";
 
 // Components
 import Banner from "@/components/sections/banner/banner";
@@ -12,7 +13,7 @@ import ProductHighlight from "@/components/sections/product-highlight/product-hi
 import ContentGrid from "@/components/sections/content-grid/content-grid";
 import BlogGrid from "@/components/dynamic-sections/blog-grid";
 import Testimonials from "@/components/sections/testimonials/testimonials";
-import FAQ from "@/components/sections/faq/faq";
+import FaqFromPath from "@/components/sections/faq/faq-from-path";
 import CtaBannerOne from "@/components/sections/cta-banners/cta-banner-1";
 import IsLoading from "@/components/handlers/is-loading";
 
@@ -24,12 +25,10 @@ import {
     challengeFrameData,
     productHighlightData,
     contentGridData,
-    contentGridData2,
-    faqData
+    contentGridData2
 } from "./data";
 
 import { getPageMetadata } from "@/seo/seo-map-data";
-
 
 export async function generateMetadata() {
     return getPageMetadata("/products/operational-excellence/knowledge-base");
@@ -138,11 +137,11 @@ export default async function KnowledgeBase() {
                 btnPrimary={null}
             />
 
-            <FAQ
+            <FaqFromPath
+                path="/products/operational-excellence/knowledge-base"
                 eyebrow="Common questions"
                 title="Knowledge Base<span class='colorPrimary'>,</span> answered"
                 button={null}
-                data={faqData}
             />
 
             <CtaBannerOne

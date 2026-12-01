@@ -179,29 +179,3 @@ export const moduleStatsData = [
     }
 ]
 
-export const faqData = [
-    {
-        question: "How do you keep standards consistent across multiple locations?",
-        answer: "Every location runs the same digital checks, scored the same way, so you can compare locations directly and hold them all to one standard. When a location slips, the gap is routed to an owner as a task and tracked to proof of completion, so consistency is maintained rather than hoped for."
-    },
-    {
-        question: "What is audit management software?",
-        answer: "Audit management software replaces paper checklists with digital checks run on-site, scored against your standards and stored with photos and sign-offs. Serve First goes further: a failed check automatically raises a corrective task, so the audit leads to a fix, not just a score."
-    },
-    {
-        question: "Can we compare standards between locations?",
-        answer: "Yes. Every location is scored against the same standards in one operating picture, so you can rank locations, spot outliers and see which standards drive the difference, with EVA explaining the cause in plain English."
-    },
-    {
-        question: "How do we know a fix actually held?",
-        answer: "Every corrective task is tracked to proof of completion, and the next audit shows whether the standard is being met. If the same issue reappears, it is visible immediately, so repeat problems get a different conversation."
-    },
-    {
-        question: "How do you audit standards across multiple locations?",
-        answer: "Serve First runs the same digital audits at every location, scored consistently, so you can compare locations directly. Results roll up into one operating picture and any failed check raises a corrective task, so an audit leads to a fix rather than just a score."
-    },
-    {
-        question: "How do we stop the same issues recurring?",
-        answer: "Every fix is tracked to proof of completion and the next audit shows whether the standard held. If an issue reappears it is visible immediately, so recurring problems get caught and fixed rather than quietly returning."
-    }
-]

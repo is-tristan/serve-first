@@ -5,7 +5,7 @@ import HowItWorks from "@/components/sections/how-it-works/how-it-works";
 import ProductHighlight from "@/components/sections/product-highlight/product-highlight";
 import ModuleStats from "@/components/sections/module-stats/module-stats";
 import ChallengeFrame from "@/components/sections/challenge-frame/challenge-frame";
-import FAQ from "@/components/sections/faq/faq";
+import FaqFromPath from "@/components/sections/faq/faq-from-path";
 import CtaBannerContact from "@/components/sections/cta-banners/cta-banner-contact";
 
 // Data
@@ -14,12 +14,10 @@ import {
     howItWorksData,
     productHighlightData,
     moduleStatsData,
-    challengeFrameData,
-    faqData
+    challengeFrameData
 } from "./data";
 
 import { getPageMetadata } from "@/seo/seo-map-data";
-
 
 export async function generateMetadata() {
     return getPageMetadata("/solutions/by-challenge/data-to-action");
@@ -77,11 +75,11 @@ export default function DataToAction() {
                 btnPrimary={null}
             />
 
-            <FAQ
+            <FaqFromPath
+                path="/solutions/by-challenge/data-to-action"
                 eyebrow="Common questions"
                 title="Insight to action<span class='colorPrimary'>,</span> answered"
                 button={null}
-                data={faqData}
             />
 
             <CtaBannerContact

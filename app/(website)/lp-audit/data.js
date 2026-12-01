@@ -130,22 +130,3 @@ export const lpFeaturedListData2 = [
     }
 ]
 
-
-export const faqData = [
-    {
-        question: "Do we have to rebuild our checklists?",
-        answer: "No. Bring the checklists you already use and set them up as custom forms."
-    },
-    {
-        question: "Who runs the audits?",
-        answer: "Your own teams. Area managers, store leads, and compliance teams run audits in the app, so the standard stays in your hands."
-    },
-    {
-        question: "What if there's no signal on-site?",
-        answer: "Audits keep running offline and sync automatically when the connection returns."
-    },
-    {
-        question: "Does it cover HACCP and ISO?",
-        answer: "Yes. Build checklists for HACCP, SOPs, ISO standards, and safety checks, all in one place."
-    }
-]

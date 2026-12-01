@@ -180,33 +180,3 @@ export const moduleStatsData = [
     }
 ]
 
-export const faqData = [
-    {
-        question: "How do you prove operational improvement?",
-        answer: "By keeping the signal, the action and the outcome together. Serve First records what was found, what was done and what happened next, so improvement is a documented chain rather than a claim, for any location and any period."
-    },
-    {
-        question: "What is proof of completion?",
-        answer: "Every corrective task carries evidence that it was done, by whom and when, with photos and sign-offs where relevant. That record is what turns \"we fixed it\" into \"here is the fix, verified.\""
-    },
-    {
-        question: "Can we show ROI to the board?",
-        answer: "Yes. Because every action is tied to the outcome that followed, you can show the trend, the work behind it and the result side by side, which is the story a board actually wants to see."
-    },
-    {
-        question: "Who decides what the next action is?",
-        answer: "Failed checks raise corrective tasks automatically against your standards, and EVA recommends the next actions with the reason behind them, shaped by role. Your team stays in control of what is assigned and to whom."
-    },
-    {   
-        question: "Does EVA explain what drove a change?",
-        answer: "Yes. EVA reads the trend and the actions behind it and explains, in plain English, what moved the number, at which locations and why, so the cause is named rather than guessed."
-    },
-    {
-        question: "How do you measure operational improvement?",
-        answer: "By tying every action to the signal it came from and the outcome that followed. Serve First records what was found, what was done and what changed, so improvement is a documented chain you can measure per location and per period, not a claim."
-    },
-    {
-        question: "Can we benchmark locations against each other?",
-        answer: "Yes. Because every location is scored the same way in one operating picture, you can compare locations directly, see which are improving and which are slipping, and EVA explains what is driving the difference."
-    }
-]

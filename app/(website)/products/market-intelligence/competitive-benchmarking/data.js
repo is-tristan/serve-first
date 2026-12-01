@@ -225,29 +225,3 @@ export const contentGridData = [
     }
 ]
 
-export const faqData = [
-    {
-        question: "What does competitive benchmarking actually do?",
-        answer: "It compares each of your locations with the rivals near it, using their public reviews. Serve First scores both the same way and shows you where you are ahead, where you are behind, and the topics driving the difference, so a comparison leads to a fix rather than just a chart."
-    },
-    {
-        question: "How do you know which competitors to compare us with?",
-        answer: "Serve First works out the nearby competitors for each location automatically, so every location is measured against the rivals that actually compete for its customers, not a generic national list."
-    },
-    {
-        question: "Where does the data come from?",
-        answer: "From public reviews of your locations and their local competitors. Serve First reads the words, not just the star rating, and scores the sentiment and topics behind each one."
-    },
-    {
-        question: "How often is it updated?",
-        answer: "Competitor reviews are refreshed each month, so you have a current read on every local market rather than a one-off snapshot that dates quickly."
-    },
-    {
-        question: "Can we act on what it shows, or is it just a report?",
-        answer: "You can act on it. The gaps become tasks and training routed to the right location and owner, tracked through to done, so each location closes the distance on the rivals that matter to it."
-    },
-    {
-        question: "Does it work across lots of locations?",
-        answer: "Yes. Serve First is built for multi-location operators. Every location is benchmarked in one operating picture, so you can see where you lead, where you trail and where to focus, however many locations you run."
-    }
-]

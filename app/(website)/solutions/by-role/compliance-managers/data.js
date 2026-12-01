@@ -174,21 +174,3 @@ export const challengeFrameData = [
     }
 ]
 
-export const faqData = [
-    {
-        question: "How does Serve First help with Martyn's Law?",
-        answer: "It turns your Martyn's Law duties into structured checklists run at every venue, captures the evidence as the work is done and keeps an audit trail, so you can demonstrate your protection measures on request."
-    },
-    {
-        question: "Is the evidence good enough for an audit?",
-        answer: "Every check is timestamped, attributed and stored with its photos and sign-offs, so the audit trail shows what was done, by whom and when, across every location."
-    },
-    {
-        question: "What happens when a check fails?",
-        answer: "A corrective action is raised automatically, routed to an owner with a due date and tracked to proof of completion, so gaps are closed and documented."
-    },
-    {
-        question: "Can I prove compliance across every location at once?",
-        answer: "Yes. Every location reports into one operating picture, so you can see compliance status across your business and produce evidence for any location immediately."
-    }
-]

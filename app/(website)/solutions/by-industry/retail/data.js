@@ -127,7 +127,6 @@ export const moduleStatsData = [
     }
 ]
 
-
 export const contentGridData = [
     {
         title: "Inconsistent standards",
@@ -167,29 +166,3 @@ export const contentGridData = [
     },
 ]
 
-export const faqData = [
-    {
-        question: "What is retail customer experience software?",
-        answer: "Retail customer experience software helps multi-store retailers capture customer feedback, audit store standards and turn both into action in one place. Serve First connects what customers feel with how each store runs, then routes every gap to a manager and tracks it to proof of completion, so feedback ends in a fix rather than a report."
-    },
-    {
-        question: "How do you keep standards consistent across stores?",
-        answer: "Every store runs the same digital audits, scored the same way, so you can compare locations directly and hold them all to one standard. When a store slips, the gap is raised as a task, routed to an owner and tracked to done, so consistency is maintained rather than hoped for."
-    },
-    {
-        question: "Can it handle mystery shopping and CSAT together?",
-        answer: "Yes. Mystery shopping visits and CSAT surveys feed the same operating picture as your audits, so customer perception and store execution sit side by side and EVA can show where one is dragging the other."
-    },
-    {
-        question: "Does it work for a large store network?",
-        answer: "Serve First is built for multi-location retail. Every store reports into one operating picture, so headquarters can rank locations, spot the ones slipping and fix them, however many stores you run."
-    },
-    {
-        question: "How does it improve the in-store customer experience?",
-        answer: "By connecting what customers say to what each store does. Feedback and mystery shopping show where the experience drops, EVA points to the cause, and the fix is routed to the store and tracked, so the in-store experience improves rather than just being measured."
-    },
-    {
-        question: "Can it reduce the time spent on store audits?",
-        answer: "Yes. Digital audits replace paper and spreadsheets, scores roll up automatically and failed checks raise tasks on their own, so managers spend less time collating and more time fixing, with the evidence captured as they go."
-    }
-]

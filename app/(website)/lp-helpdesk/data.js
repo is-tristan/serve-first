@@ -120,22 +120,3 @@ export const lpFeaturedListData2 = [
     }
 ]
 
-
-export const faqData = [
-    {
-        question: "Do customers have to contact us differently?",
-        answer: "No. They keep using the email addresses they already know. Helpdesk adds owners, structure, and reporting behind them."
-    },
-    {
-        question: "Can different teams have their own view?",
-        answer: "Yes. Each team sees only its own tickets, whether that's operations, billing, or supply chain."
-    },
-    {
-        question: "Do AI replies go out automatically?",
-        answer: "No. AI drafts the reply from the conversation and your knowledge base, and your team edits it before sending."
-    },
-    {
-        question: "Is there an audit trail?",
-        answer: "Yes. Every email, text, note, and status change is logged against the ticket."
-    }
-]

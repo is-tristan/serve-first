@@ -265,30 +265,3 @@ export const contentGridData2 = [
     },
 ]
 
-
-export const faqData = [
-    {
-        question: "What is task management software?",
-        answer: "Task management software routes the right action to the right person, with deadlines, ownership and progress you can see. Serve First creates tasks from feedback, audits and tickets, so insight becomes tracked action rather than a note that goes nowhere.",
-    },
-    {
-        question: "Where do tasks come from?",
-        answer: "A task can be created from a low score, a failed audit or a ticket, so the signal that flags a problem also raises the action, with no re-entering data between tools."
-    },
-    {
-        question: "How are tasks assigned?",
-        answer: "Tasks are assigned by location and team, with priorities and deadlines, so each location knows what it owns and the work is never sitting with nobody."
-    },
-    {
-        question: "How do we stop tasks going quiet?",
-        answer: "Automatic overdue alerts keep long-running issues visible, so a task that stalls is surfaced rather than quietly slipping off the list."
-    },
-    {
-        question: "Can we see progress across all your locations?",
-        answer: "Yes. Live progress is visible across every location in one operating picture, so you can see what is done, what is open and where follow-through is lagging."
-    },
-    {
-        question: "Does it work across multiple locations?",
-        answer: "Serve First is built for multi-location operations. Every task rolls up into one operating picture, so action is tracked to done across your whole business, however many locations you run."
-    }
-]

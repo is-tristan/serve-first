@@ -241,29 +241,3 @@ export const industryCardsData = [
     },
 ]
 
-export const faqData = [
-    {
-        question: "What does action mean in Serve First?",
-        answer: "Action is the third stage of the Serve First loop. It turns insight into role-based plans and tasks, routed to the right person on the frontline, tracked through to proof of completion, so the loop closes and you can show what changed."
-    },
-    {
-        question: "How is this different from a tool that just gives insights?",
-        answer: "Most tools stop at the insight. Serve First takes the next step: it shapes the insight into a role-based plan, assigns each action with an owner and deadline, and tracks it to proof of completion, so knowing actually becomes doing."
-    },
-    {
-        question: "Does EVA carry out actions on its own?",
-        answer: "No. EVA is advisory. It recommends the next step and the reason why. Your team decides whether to act, assigns the task and owns it. Nothing is acted on automatically without a person."
-    },
-    {
-        question: "What is proof of completion?",
-        answer: "It means an action is only closed with evidence that it was done, such as a note, photo or check, rather than just marking a task complete. Records are timestamped and location-tagged, so they are available as evidence when you need them."
-    },
-    {
-        question: "Can I see whether the fix actually worked?",
-        answer: "Yes. Once an action closes, the result feeds back into the operating picture, so you can see the score move after the fix and prove the change, by location and across your business."
-    },
-    {
-        question: "Does it work across many locations and roles?",
-        answer: "Yes. Serve First is built for multi-location operators. Actions are routed by location and role, so each location and each team gets the fixes that are theirs to own, all tracked in one operating picture."
-    }
-]

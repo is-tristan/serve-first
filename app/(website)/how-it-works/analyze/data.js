@@ -229,33 +229,3 @@ export const industryCardsData = [
     },
 ]
 
-export const faqData = [
-    {
-        question: "What does analyze mean in Serve First?",
-        answer: "Analyze is the second stage of the Serve First loop. EVA reads every captured signal as it lands, scores sentiment, groups the themes that matter and explains, in plain English, what is behind the numbers at each location, ready to turn into action."
-    },
-    {
-        question: "What is EVA?",
-        answer: "EVA is the always-on analyst built into Serve First. It reads the signals across every location, scores sentiment, surfaces themes and recommends the next step. EVA is advisory: it suggests where to act and why, and your team decides and assigns the action."
-    },
-    {
-        question: "Does analysis happen in real time?",
-        answer: "Yes. Each signal is scored and themed the moment it lands rather than at month end, so a shift in sentiment shows up as it starts and you can act while the issue is still cheap to fix."
-    },
-    {
-        question: "Will it tell me why a score changed, not just that it did?",
-        answer: "Yes. EVA groups responses into the themes driving the score and explains the reason in plain English, so you see the cause behind the number, by location and across all your locations, without reading every comment by hand."
-    },
-    {
-        question: "Does EVA make decisions on its own?",
-        answer: "No. EVA is advisory. It surfaces what needs attention, the reason why and a recommended next step. Your team decides whether to act and assigns the task. Nothing is acted on automatically without a person."
-    },
-    {
-        question: "Can it analyze every location together?",
-        answer: "Yes. Serve First is built for multi-location operators. EVA analyzes customer, operational and market signals together in one operating picture, so you see each location on its own and your whole business at once."
-    },
-    {
-        question: "Where is EVA's analysis processed? Is my data secure?",
-        answer: "EVA processes all analysis securely within our cloud infrastructure hosted on AWS. Your data never leaves a trusted, enterprise grade environment."
-    }
-]

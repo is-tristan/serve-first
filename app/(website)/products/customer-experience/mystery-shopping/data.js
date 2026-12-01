@@ -264,30 +264,3 @@ export const contentGridData2 = [
     },
 ]
 
-
-export const faqData = [
-    {
-        question: "What is mystery shopping?",
-        answer: "Mystery shopping software manages covert, scenario-based visits that score the real customer experience against your brand standards. Serve First captures the visit with evidence and routes the findings into tasks, so a visit leads to a fix rather than a report on a shelf."
-    },
-    {
-        question: "How is this different from a customer survey?",
-        answer: "A survey captures what customers choose to tell you. Mystery shopping sends a trained mystery shopper to measure the experience against your standards, so you get evidence of what actually happens on the floor, not just an opinion after the fact."
-    },
-    {
-        question: "What do we get back from each visit?",
-        answer: "Structured scorecards per location with photo and video evidence, scored against your standards, so you can see exactly where service slips rather than receiving a vague impression weeks later."
-    },
-    {
-        question: "Can we benchmark against competitors?",
-        answer: "Yes. Competitor benchmarking is built in, so you can score your own locations and competitors' locations the same way and see where you lead and where you have ground to make up."
-    },
-    {
-        question: "What happens to the findings?",
-        answer: "Results route straight to the right manager as tasks, training and proof of completion, so a failed standard becomes a tracked corrective action rather than a finding nobody owns."
-    },
-    {
-        question: "Does it work across multiple locations?",
-        answer: "Serve First is built for multi-location operations. Visit findings roll up into one operating picture, so patterns across locations surface early and you can step in before they become company-wide problems."
-    }
-]

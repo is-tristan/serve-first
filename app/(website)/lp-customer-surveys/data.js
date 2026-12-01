@@ -120,22 +120,3 @@ export const lpFeaturedListData2 = [
     }
 ]
 
-
-export const faqData = [
-    {
-        question: "Can we use our own branding?",
-        answer: "Yes. Your logo, colors, and images on every survey."
-    },
-    {
-        question: "How do customers take the survey?",
-        answer: "By link, QR code, email, in-store tablet, or app. Whatever fits the moment."
-    },
-    {
-        question: "What happens when someone leaves a low score?",
-        answer: "The right manager gets an alert by email, SMS, or WhatsApp, and a ticket can open automatically so the follow-up gets tracked."
-    },
-    {
-        question: "Can surveys help our Google reviews?",
-        answer: "Yes. Every customer can be shown a Google review QR code when they finish the survey."
-    }
-]

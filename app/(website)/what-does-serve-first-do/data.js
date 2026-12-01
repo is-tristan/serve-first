@@ -188,33 +188,3 @@ export const moduleStatsData = [
     }
 ]
 
-export const faqData = [
-    {
-        question: "What is Serve First?",
-        answer: "Serve First is a Customer Experience and Operational Intelligence platform for multi-location businesses. It brings customer feedback, operational standards, compliance, audits, mystery shopping and online reviews into one place, then helps teams act on what it finds with assigned tasks, workflows, training and proof of completion."
-    },
-    {
-        question: "What industries does Serve First work with?",
-        answer: "Serve First works with multi-location businesses in retail, leisure and hospitality, healthcare, restaurants, facilities management, and venues and events. It's built for any organization that needs the same standard to hold across many locations."
-    },
-    {
-        question: "What is EVA and what does it do?",
-        answer: "EVA is Serve First's built-in intelligence layer. It reads feedback and operational data as it arrives, clusters themes, scores sentiment and writes plain-English summaries, so teams understand what the data means and what to do next without interpreting dashboards themselves."
-    },
-    {
-        question: "How does Serve First differ from traditional mystery shopping providers?",
-        answer: "Traditional mystery shopping providers deliver a report on the visit. Serve First includes mystery shopping but connects it to customer feedback, audits, compliance and reputation, then turns the findings into assigned actions and tracks whether performance improves over time."
-    },
-    {
-        question: "Does Serve First combine mystery shopping and customer feedback in one platform?",
-        answer: "Yes. Serve First captures mystery shopping, customer surveys, feedback terminals, audits and online reviews in one platform, so the picture of each location is connected rather than split across separate tools."
-    },
-    {
-        question: "What is the Capture, Analyze, Action model?",
-        answer: "Capture, Analyze, Action is how Serve First works. Capture brings together every customer, operational and market signal. Analyze finds the patterns, risks and root causes behind the data. Action turns insight into assigned tasks, workflows and training, with proof of completion."
-    },
-    {
-        question: "What is Martyn's Law and does Serve First help with compliance?",
-        answer: "Martyn's Law (the Terrorism (Protection of Premises) Act) is UK legislation requiring venues and public premises to take steps to be better prepared for and protected from terrorist attacks, with duties scaling up according to a venue's capacity. Serve First helps you meet it by turning your Martyn's Law duties into structured checklists run at every venue, capturing evidence as the work is done and keeping an audit trail per location, so you can demonstrate your protection measures on request.",
-    },
-]

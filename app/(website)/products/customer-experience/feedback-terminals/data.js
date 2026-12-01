@@ -236,30 +236,3 @@ export const contentGridData2 = [
     },
 ]
 
-
-export const faqData = [
-    {
-        question: "What are customer feedback terminals?",
-        answer: "Feedback terminals are branded touchscreen kiosks placed at the point of experience, so customers rate a visit in seconds while it is fresh. Every response syncs to your dashboard in real time and the low scores trigger a fix, not just a record."
-    },
-    {
-        question: "Do the terminals work offline?",
-        answer: "Yes. Terminals keep capturing responses when the connection drops and sync automatically once it returns, so no location is ever a blind spot and you don't lose feedback on a busy day."
-    },
-    {
-        question: "What happens when a customer leaves a low score?",
-        answer: "A low score triggers an alert and a task, and Serve First routes it to the right manager while the customer still cares, so a poor experience is fixed quickly rather than read about weeks later."
-    },
-    {
-        question: "Can we brand the terminals and set our own questions?",
-        answer: "Yes. The terminals carry your branding and your questions, so the experience feels like yours and you ask exactly what matters at each location."
-    },
-    {
-        question: "How does terminal feedback connect to the operation?",
-        answer: "Because terminals sit in the same platform as audits, tasks and your other signals, an in-the-moment score and the location behind it appear together, and the fix is routed to an owner and tracked to proof of completion."
-    },
-    {
-        question: "Does it work across multiple locations?",
-        answer: "Serve First is built for multi-location operations. Every terminal reports into one operating picture, so you can compare locations, see where scores are slipping and fix them, however many you run."
-    }
-]

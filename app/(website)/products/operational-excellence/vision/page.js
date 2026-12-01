@@ -4,13 +4,12 @@ import ScrollBanner from "@/components/screens/products/operational-excellence/v
 import IndustrySection from "@/components/screens/products/operational-excellence/vision/main/industry/industry-section";
 import PlatformStory from "@/components/sections/platform-story/platform-story";
 import ProblemSolutions from "@/components/screens/products/operational-excellence/vision/main/problem-solutions/problem-solutions";
-import Faq from "@/components/sections/faq/faq";
+import FaqFromPath from "@/components/sections/faq/faq-from-path";
 import CtaBannerOne from "@/components/sections/cta-banners/cta-banner-1";
 
 // Data
 import {
-    platformStoryData,
-    visionFaqData
+    platformStoryData
 } from "./data";
 
 import { getPageMetadata } from "@/seo/seo-map-data";
@@ -51,12 +50,12 @@ export default function VisionPage() {
 
             <ProblemSolutions />
 
-            <Faq
+            <FaqFromPath
+                path="/products/operational-excellence/vision"
                 theme="dark"
                 eyebrow="Intelligent video analytics, answered"
                 eyebrowColor="colorSecondary"
                 title="Common questions about VISION"
-                data={visionFaqData}
                 button={null}
             />
 

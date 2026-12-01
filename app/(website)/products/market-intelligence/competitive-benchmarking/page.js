@@ -1,5 +1,6 @@
 // React
-import { Suspense } from "react";
+import {
+    Suspense } from "react";
 
 // Components
 import Banner from "@/components/sections/banner/banner";
@@ -12,7 +13,7 @@ import ProductHighlight from "@/components/sections/product-highlight/product-hi
 import ContentGrid from "@/components/sections/content-grid/content-grid";
 import BlogGrid from "@/components/dynamic-sections/blog-grid";
 import Testimonials from "@/components/sections/testimonials/testimonials";
-import FAQ from "@/components/sections/faq/faq";
+import FaqFromPath from "@/components/sections/faq/faq-from-path";
 import CtaBannerOne from "@/components/sections/cta-banners/cta-banner-1";
 import IsLoading from "@/components/handlers/is-loading";
 
@@ -23,12 +24,10 @@ import {
     roleContextData,
     challengeFrameData,
     productHighlightData,
-    contentGridData,
-    faqData
+    contentGridData
 } from "./data";
 
 import { getPageMetadata } from "@/seo/seo-map-data";
-
 
 export async function generateMetadata() {
     return getPageMetadata("/products/market-intelligence/competitive-benchmarking");
@@ -126,11 +125,11 @@ export default async function ReviewMonitoring() {
 
             </Suspense>
 
-            <FAQ
+            <FaqFromPath
+                path="/products/market-intelligence/competitive-benchmarking"
                 eyebrow="Common questions"
                 title="Competitive benchmarking<span class='colorPrimary'>,</span> answered"
                 button={null}
-                data={faqData}
             />
 
             <CtaBannerOne

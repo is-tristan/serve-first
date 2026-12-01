@@ -295,30 +295,3 @@ export const moduleStatsData = [
     }
 ]
 
-
-export const faqData = [
-    {
-        question: "What is customer survey software?",
-        answer: "Customer survey software lets you build a survey once and send it across the channels your customers use, then turns the responses into structured insight. Serve First goes further, routing what you learn into tasks so a survey leads to action, not just a results screen."
-    },
-    {
-        question: "Which channels can I run surveys on?",
-        answer: "Web, kiosk, email and SMS, from one builder. You design the survey once and Serve First fits it to each channel, so you reach customers wherever they are without rebuilding it for every format."
-    },
-    {
-        question: "Can surveys adapt to each respondent?",
-        answer: "Yes. Logic branching shows each customer only the questions that apply to them, which keeps the survey short, lifts completion rates and gives you cleaner data to work from."
-    },
-    {
-        question: "How quickly do results come back?",
-        answer: "Responses stream in live, with sentiment scoring applied as each answer lands, so the themes worth attention surface the same day rather than at the end of a reporting cycle."
-    },
-    {
-        question: "Does survey feedback connect to operations?",
-        answer: "Yes. Because surveys sit in the same platform as audits, tasks and the rest of your operation, a drop in a score and the location behind it appear together, and the follow-up is routed to an owner and tracked."
-    },
-    {
-        question: "Does it work across multiple locations?",
-        answer: "Serve First is built for multi-location operations. Survey results roll up into one operating picture, so you can compare locations, spot the ones slipping and fix them, however many you run."
-    }
-]

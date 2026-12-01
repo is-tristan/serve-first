@@ -265,30 +265,3 @@ export const contentGridData2 = [
     },
 ]
 
-
-export const faqData = [
-    {
-        question: "What is knowledge base software?",
-        answer: "Knowledge base software keeps procedures, policies and training in one searchable place, so teams find the right answer without asking around. Serve First adds version control and role-based access, so each team sees the current answer that applies to them."
-    },
-    {
-        question: "How does it keep content current?",
-        answer: "Version control keeps a single current answer live, so old guidance is retired rather than left to confuse, and teams are never working from an out-of-date document."
-    },
-    {
-        question: "Can different teams see different content?",
-        answer: "Yes. Role-based access means each team sees what applies to them and nothing out of date, so a location manager and a regional lead each get the guidance relevant to their role."
-    },
-    {
-        question: "How do teams find the right answer quickly?",
-        answer: "Content is centralized and searchable, and guidance links straight from the tickets and tasks teams are already working on, so the answer is found in seconds, in context."
-    },
-    {
-        question: "Can EVA answer from our documentation?",
-        answer: "Yes. You can ask EVA a policy or procedure question and get the answer drawn from your own documentation, with the source shown, so you can trust where it came from."
-    },
-    {
-        question: "Does it work across multiple locations?",
-        answer: "Serve First is built for multi-location operations. Every location works from the same current answer in one place, so standards stay consistent however many locations you run."
-    }
-]

@@ -129,7 +129,6 @@ export const moduleStatsData = [
     }
 ]
 
-
 export const contentGridData = [
     {
         title: "Inconsistent standards",
@@ -169,29 +168,3 @@ export const contentGridData = [
     },
 ]
 
-export const faqData = [
-    {
-        question: "What is guest experience software?",
-        answer: "Guest experience software helps hospitality operators capture guest feedback and turn it into action across every location. Serve First connects feedback from terminals, surveys and reviews with how each location runs, then routes the fix to an owner and tracks it to proof of completion, so a dip is caught before it shows up in your ratings.",
-    },
-    {
-        question: "How does it help with online reviews?",
-        answer: "Review monitoring brings reviews from across the web into one place, EVA surfaces the recurring themes, and each issue can be routed to the location as a task, so you respond and fix the cause rather than just reading the score."
-    },
-    {
-        question: "Can we capture guest feedback on-site?",
-        answer: "Yes. Feedback terminals capture how guests feel in the moment, on-site, and Survey reaches them on web, email and SMS, so you see every guest at every location rather than a sample from one channel."
-    },
-    {
-        question: "Does it work across multiple locations?",
-        answer: "Serve First is built for multi-location hospitality. Every hotel, spa or attraction reports into one operating picture, so you can compare locations, spot the ones slipping and fix them, wherever they are."
-    },
-    {
-        question: "How does it improve guest satisfaction scores?",
-        answer: "By turning feedback into action fast. Guest sentiment is captured at every touchpoint, EVA flags what is dragging the score and the fix is routed to the team that owns it, so the issues behind a low score get resolved rather than repeated."
-    },
-    {
-        question: "Can it bring all our guest feedback channels together?",
-        answer: "Yes. Surveys, on-site terminals and online reviews feed one operating picture, so you see every guest across every channel and location in one place, instead of a different tool for each source."
-    }
-]

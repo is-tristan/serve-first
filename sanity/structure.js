@@ -49,7 +49,7 @@ export const structure = (S, context) =>
                 .icon(SearchIcon)
                 .child(
                     S.documentTypeList("pageSeo")
-                        .title("Page SEO")
+                        .title("Page SEO & FAQ")
                 ),
             orderableDocumentListDeskItem({
                 type: "testimonial",

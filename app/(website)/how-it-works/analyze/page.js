@@ -1,4 +1,5 @@
-import { Suspense } from "react";
+import {
+    Suspense } from "react";
 
 // Components
 import Banner from "@/components/sections/banner/banner";
@@ -10,7 +11,7 @@ import IndustryCards from "@/components/sections/industry-cards/industry-cards";
 import Testimonials from "@/components/sections/testimonials/testimonials";
 import BlogGrid from "@/components/dynamic-sections/blog-grid";
 import IsLoading from "@/components/handlers/is-loading";
-import FAQ from "@/components/sections/faq/faq";
+import FaqFromPath from "@/components/sections/faq/faq-from-path";
 import CtaBannerOne from "@/components/sections/cta-banners/cta-banner-1";
 
 // Data
@@ -19,8 +20,7 @@ import {
     howItWorksData,
     contentGridData,
     howItWorksData2,
-    industryCardsData,
-    faqData
+    industryCardsData
 } from "./data";
 
 import { getPageMetadata } from "@/seo/seo-map-data";
@@ -114,14 +114,14 @@ export default function Analyze() {
 
             </Suspense>
 
-            <FAQ
+            <FaqFromPath
+                path="/how-it-works/analyze"
                 eyebrow="Common questions"
                 title="Frequently asked questions"
                 button={{
                     text: "Still have questions? Contact us",
                     href: "/company/contact-us",
                 }}
-                data={faqData}
             />
 
             <CtaBannerOne

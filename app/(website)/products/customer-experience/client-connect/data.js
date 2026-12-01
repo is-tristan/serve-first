@@ -233,29 +233,3 @@ export const contentGridData = [
     },
 ]
 
-export const faqData = [
-    {
-        question: "What is Client Connect?",
-        answer: "Client Connect is a B2B client feedback tool built into Serve First. Account and customer success teams use it to send structured review invitations to their clients and see the responses sit alongside the operational data already in the platform, so feedback connects to what was actually delivered."
-    },
-    {
-        question: "How is it different from a standalone feedback tool?",
-        answer: "A standalone tool tells you what a client thinks. Client Connect shows what they think next to your audits, tickets and KPIs, so you can see the cause behind the score. It runs in the platform your team already uses, with no second login and no integration to maintain."
-    },
-    {
-        question: "Who is Client Connect for?",
-        answer: "It is built for B2B service businesses where the client relationship is contract-driven, multi-stakeholder and renewable. The day-to-day users are account managers, customer success leads and operations directors who own client relationships and need something they can run themselves."
-    },
-    {
-        question: "Can we collect feedback from more than one contact per client?",
-        answer: "Yes. You manage clients and contacts in a lightweight CRM view and can weight responses by seniority, so you hear from every stakeholder who shapes the relationship, not just a single contact, and a client with many locations still rolls up to one account view."
-    },
-    {
-        question: "How often can we send reviews?",
-        answer: "On whatever cadence suits the relationship: monthly performance check-ins, quarterly business reviews, annual relationship reviews or an ad hoc post-meeting survey. Sends can be scheduled and recur per contract, and every invitation is tracked from draft through to response."
-    },
-    {
-        question: "How is Client Connect priced?",
-        answer: "Client Connect is priced per contract, not per location, per user or per response, which matches the way the relationships you are protecting actually renew. Talk to us for current pricing and the tier that fits the number of contracts you manage."
-    }
-]

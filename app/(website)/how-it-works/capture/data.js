@@ -257,29 +257,3 @@ export const industryCardsData = [
     },
 ]
 
-export const faqData = [
-    {
-        question: "What does capture mean in Serve First?",
-        answer: "Capture is the first stage of the Serve First loop. It brings every customer, operational and market signal into one place, in real time, across all your locations. That includes feedback terminals, surveys, reviews, mystery shopping, audits and benchmarking, ready to analyze and act on."
-    },
-    {
-        question: "Which channels can Serve First capture from?",
-        answer: "Serve First captures across web, kiosk, email and SMS, plus branded feedback terminals, online reviews, mystery shopping visits, audits and competitive benchmarking. Every signal is tied to the right location, team and contract automatically."
-    },
-    {
-        question: "Is feedback captured in real time?",
-        answer: "Yes. Signals land the moment they happen rather than at month end. Capture keeps working offline and syncs when the connection returns, so nothing waits for a manual upload and nothing is lost."
-    },
-    {
-        question: "Do I have to use every product to capture signals?",
-        answer: "No. Switch on only the capture tools you need. Because they are connected, whatever you capture flows into one operating picture and straight through to analysis and action, so you can start small and add more later."
-    },
-    {
-        question: "What happens to a signal once it is captured?",
-        answer: "Captured signals pass straight to EVA and the operating picture, where they are scored, themed and turned into recommended next steps. Your team assigns the action. Nothing has to be re-entered or exported between tools."
-    },
-    {
-        question: "Can Serve First capture across many locations at once?",
-        answer: "Yes. Serve First is built for multi-location operators. Every signal is mapped to its location, and a single client with many locations still rolls up to one account view, so you see each location and your whole business together."
-    }
-]

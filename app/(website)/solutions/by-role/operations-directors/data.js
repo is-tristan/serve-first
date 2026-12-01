@@ -182,21 +182,3 @@ export const challengeFrameData = [
     }
 ]
 
-export const faqData = [
-    {
-        question: "How does Serve First keep standards consistent across locations?",
-        answer: "Every location runs the same digital audits and checks, scored the same way, so you can compare locations directly and hold them all to one standard, rather than trusting each location to grade its own work.",
-    },
-    {
-        question: "What happens when a check fails?",
-        answer: "A corrective task is raised automatically, routed to the owner who can fix it, with a due date and proof of completion, so the gap is closed and you can see it was."
-    },
-    {
-        question: "Can I see everything in one place?",
-        answer: "Yes. Audits, tasks, helpdesk and customer feedback report into one operating picture, so you manage every location from one view instead of stitching tools together."
-    },
-    {
-        question: "Do I still get reporting without a separate tool?",
-        answer: "Outcome tracking is built in. You see standards, completion and the trend over time in one place, with proof of completion behind every fix."
-    }
-]

@@ -1,5 +1,6 @@
-import { defineField, defineType } from "sanity"
+import { defineArrayMember, defineField, defineType } from "sanity"
 
+import { HelpCircleIcon } from "@sanity/icons/HelpCircle"
 import { SearchIcon } from "@sanity/icons/Search"
 
 import { apiVersion } from "../env"
@@ -72,11 +73,47 @@ export const pageSeo = defineType({
                 layout: "tags",
             },
         }),
+        // Hides the page from search engines and the auto-generated sitemap
         defineField({
             name: "noIndex",
             title: "Hide from search engines",
             type: "boolean",
+            description: "Removes this page from the sitemap and tells search engines not to index it.",
             initialValue: false,
+        }),
+        // Per-route FAQ used by the on-page accordion and FAQPage JSON-LD
+        defineField({
+            name: "faq",
+            title: "FAQ",
+            type: "array",
+            description: "Leave empty on routes without an FAQ section. When present, these power the page FAQ and FAQPage schema.",
+            of: [
+                defineArrayMember({
+                    type: "object",
+                    name: "faqItem",
+                    title: "FAQ item",
+                    icon: HelpCircleIcon,
+                    fields: [
+                        defineField({
+                            name: "question",
+                            type: "string",
+                            validation: (rule) => rule.required(),
+                        }),
+                        defineField({
+                            name: "answer",
+                            type: "text",
+                            rows: 4,
+                            validation: (rule) => rule.required(),
+                        }),
+                    ],
+                    preview: {
+                        select: {
+                            title: "question",
+                            subtitle: "answer",
+                        },
+                    },
+                }),
+            ],
         }),
     ],
     preview: {

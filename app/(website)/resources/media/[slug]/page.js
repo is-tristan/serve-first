@@ -26,7 +26,7 @@ export async function generateMetadata({ params }) {
     const description = media.seo?.description || media.excerpt
     const canonicalUrl = `${getCanonicalSiteUrl()}/resources/media/${slug}`
 
-    return {
+    const metadata = {
         title,
         description,
         alternates: {
@@ -41,6 +41,13 @@ export async function generateMetadata({ params }) {
             description,
         },
     }
+
+    // Match sitemap exclusion when editors hide a post from search engines
+    if (media.seo?.noIndex) {
+        metadata.robots = "noindex"
+    }
+
+    return metadata
 }
 
 export default async function MediaPage({ params }) {

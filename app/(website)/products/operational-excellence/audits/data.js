@@ -264,30 +264,3 @@ export const contentGridData2 = [
     },
 ]
 
-
-export const faqData = [
-    {
-        question: "What is digital audit software?",
-        answer: "Digital audit software replaces paper checklists with mobile inspections scored against your standards. Serve First captures photo evidence as you go and raises a corrective task on any failed check, so an audit ends in a fix rather than a filed form.",
-    },
-    {
-        question: "Can audits be run offline?",
-        answer: "Yes. Teams capture audits on a phone or tablet even when fully offline, recording photos and scores, and everything syncs automatically once a connection returns, so no location is a blind spot."
-    },
-    {
-        question: "What happens when a check fails?",
-        answer: "A failed item raises a corrective task automatically, routed to an owner and tracked to proof of completion, so the gap is owned and closed rather than noted and forgotten."
-    },
-    {
-        question: "Can we compare standards across locations?",
-        answer: "Yes. Every location is scored against the same standards in one operating picture, so you can see which locations meet standard and which need attention now, with EVA explaining the cause."
-    },
-    {
-        question: "Does it keep an audit trail for compliance?",
-        answer: "Yes. Every audit, score and corrective action is captured with a full, timestamped audit trail, so the evidence is ready for compliance and outcome tracking on request."
-    },
-    {
-        question: "Does it work across multiple locations?",
-        answer: "Serve First is built for multi-location operations. Every audit feeds one operating picture, so you can hold every location to a single standard, however many locations you run."
-    }
-]

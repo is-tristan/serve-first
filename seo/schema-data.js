@@ -1,15 +1,5 @@
 import { getCanonicalSiteUrl } from "@/seo/site-url"
 
-import { faqData as martynsLawFaqData } from "@/app/(website)/products/operational-excellence/martyns-law/data"
-
-import { faqData as feedbackTerminalsFaqData } from "@/app/(website)/products/customer-experience/feedback-terminals/data"
-
-import { faqData as surveyFaqData } from "@/app/(website)/products/customer-experience/survey/data"
-
-import { faqData as mysteryShoppingFaqData } from "@/app/(website)/products/customer-experience/mystery-shopping/data"
-
-import { faqData as clientConnectFaqData } from "@/app/(website)/products/customer-experience/client-connect/data"
-
 function absoluteUrl(path) {
 
     const siteUrl = getCanonicalSiteUrl()
@@ -568,17 +558,7 @@ export function getPageSchema(path) {
 
 }
 
-const faqPageData = {
-    "/products/operational-excellence/martyns-law": martynsLawFaqData,
-    "/products/customer-experience/feedback-terminals": feedbackTerminalsFaqData,
-    "/products/customer-experience/survey": surveyFaqData,
-    "/products/customer-experience/mystery-shopping": mysteryShoppingFaqData,
-    "/products/customer-experience/client-connect": clientConnectFaqData,
-}
-
-export function getFaqPageSchema(path) {
-
-    const faqItems = faqPageData[path]
+export function buildFaqPageSchema(faqItems) {
 
     if (!faqItems?.length) {
 

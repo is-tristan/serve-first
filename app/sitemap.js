@@ -10,11 +10,11 @@ const sitemapQuery = `{
         noIndex,
         _updatedAt
     },
-    "blogs": *[_type == "blog" && defined(slug.current)] | order(publishedAt desc) {
+    "blogs": *[_type == "blog" && defined(slug.current) && seo.noIndex != true] | order(publishedAt desc) {
         "slug": slug.current,
         _updatedAt
     },
-    "media": *[_type == "media" && addExternalLink != true && defined(slug.current) && count(content) > 0] | order(publishedAt desc) {
+    "media": *[_type == "media" && addExternalLink != true && defined(slug.current) && count(content) > 0 && seo.noIndex != true] | order(publishedAt desc) {
         "slug": slug.current,
         _updatedAt
     }

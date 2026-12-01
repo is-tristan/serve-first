@@ -30,7 +30,7 @@ export async function generateMetadata({ params }) {
     const description = blog.seo?.description || blog.excerpt
     const canonicalUrl = `${getCanonicalSiteUrl()}/resources/blog/${slug}`
 
-    return {
+    const metadata = {
         title,
         description,
         alternates: {
@@ -45,6 +45,13 @@ export async function generateMetadata({ params }) {
             description,
         },
     }
+
+    // Match sitemap exclusion when editors hide a post from search engines
+    if (blog.seo?.noIndex) {
+        metadata.robots = "noindex"
+    }
+
+    return metadata
 }
 
 export default async function BlogPage({ params }) {

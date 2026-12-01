@@ -1,5 +1,6 @@
 // React
-import { Suspense } from "react";
+import {
+    Suspense } from "react";
 
 // Components
 import Banner from "@/components/sections/banner/banner";
@@ -13,7 +14,7 @@ import ContentGrid from "@/components/sections/content-grid/content-grid";
 import BlogGrid from "@/components/dynamic-sections/blog-grid";
 import ModuleStats from "@/components/sections/module-stats/module-stats";
 import Testimonials from "@/components/sections/testimonials/testimonials";
-import FAQ from "@/components/sections/faq/faq";
+import FaqFromPath from "@/components/sections/faq/faq-from-path";
 import CtaBannerOne from "@/components/sections/cta-banners/cta-banner-1";
 import IsLoading from "@/components/handlers/is-loading";
 
@@ -26,12 +27,10 @@ import {
     productHighlightData,
     contentGridData,
     contentGridData2,
-    moduleStatsData,
-    faqData
+    moduleStatsData
 } from "./data";
 
 import { getPageMetadata } from "@/seo/seo-map-data";
-
 
 export async function generateMetadata() {
     return getPageMetadata("/products/customer-experience/survey");
@@ -148,11 +147,11 @@ export default async function Survey() {
                 btnPrimary={null}
             />
 
-            <FAQ
+            <FaqFromPath
+                path="/products/customer-experience/survey"
                 eyebrow="Common questions"
                 title="Customer surveys<span class='colorPrimary'>,</span> answered"
                 button={null}
-                data={faqData}
             />
 
             <CtaBannerOne

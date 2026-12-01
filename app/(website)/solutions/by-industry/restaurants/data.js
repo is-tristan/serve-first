@@ -129,7 +129,6 @@ export const moduleStatsData = [
     }
 ]
 
-
 export const contentGridData = [
     {
         title: "Inconsistent standards",
@@ -169,29 +168,3 @@ export const contentGridData = [
     },
 ]
 
-export const faqData = [
-    {
-        question: "What is restaurant operations software?",
-        answer: "Restaurant operations software helps multi-unit restaurants run food safety and service checks, capture guest feedback and turn both into action in one place. Serve First scores every location, routes each gap to an owner and tracks it to proof of completion, so standards hold at every table rather than slipping on a busy shift."
-    },
-    {
-        question: "How does it support food safety compliance?",
-        answer: "Food safety checks run as digital audits at every location, captured with timestamps, photos and sign-offs, so the evidence builds itself. A failed check raises a corrective task automatically, so the issue is closed and documented, not just noted."
-    },
-    {
-        question: "Can it track guest feedback and reviews?",
-        answer: "Yes. Survey captures guest satisfaction by location and Review monitoring brings reviews into the same picture, so guest perception and operational standards sit together and EVA can show where one affects the other."
-    },
-    {
-        question: "Does it work across many locations?",
-        answer: "Serve First is built for multi-unit restaurants. Every location reports into one operating picture, so you can compare them, spot the ones slipping and fix them, however many you run."
-    },
-    {
-        question: "How does it help maintain service standards at peak times?",
-        answer: "Standards are checked the same way on every shift, and a failed check raises a task automatically, so issues are caught and fixed even when locations are slammed, rather than slipping until someone notices."
-    },
-    {
-        question: "Can it cut the paperwork around food safety records?",
-        answer: "Yes. Checks are digital, captured with timestamps, photos and sign-offs as the shift runs, so the records build themselves and are ready for a health inspection or a brand audit without a last-minute scramble."
-    }
-]

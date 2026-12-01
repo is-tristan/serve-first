@@ -5,7 +5,7 @@ import HowItWorks from "@/components/sections/how-it-works/how-it-works";
 import ProductHighlight from "@/components/sections/product-highlight/product-highlight";
 import ModuleStats from "@/components/sections/module-stats/module-stats";
 import ChallengeFrame from "@/components/sections/challenge-frame/challenge-frame";
-import FAQ from "@/components/sections/faq/faq";
+import FaqFromPath from "@/components/sections/faq/faq-from-path";
 import CtaBannerContact from "@/components/sections/cta-banners/cta-banner-contact";
 
 // Data
@@ -14,12 +14,10 @@ import {
     howItWorksData,
     productHighlightData,
     moduleStatsData,
-    challengeFrameData,
-    faqData
+    challengeFrameData
 } from "./data";
 
 import { getPageMetadata } from "@/seo/seo-map-data";
-
 
 export async function generateMetadata() {
     return getPageMetadata("/solutions/by-role/compliance-managers");
@@ -80,11 +78,11 @@ export default function ComplianceManagers() {
                 data={challengeFrameData}
             />
 
-            <FAQ
+            <FaqFromPath
+                path="/solutions/by-role/compliance-managers"
                 eyebrow="Questions compliance leads ask"
                 title="Compliance<span class='colorPrimary'>,</span> answered"
                 button={null}
-                data={faqData}
             />
 
             <CtaBannerContact

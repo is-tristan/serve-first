@@ -129,7 +129,6 @@ export const moduleStatsData = [
     }
 ]
 
-
 export const contentGridData = [
     {
         title: "Inconsistent standards",
@@ -167,30 +166,4 @@ export const contentGridData = [
             href: "/solutions/by-challenge/data-to-action",
         }
     },
-]
-export const faqData = [
-    {
-        question: "What is patient experience software?",
-        answer: "Patient experience software helps healthcare providers capture patient feedback, run quality and compliance audits and turn both into action across every location. Serve First ties each action to proof of completion, so care standards are raised and documented rather than simply measured."
-    },
-    {
-        question: "How does it help us document compliance?",
-        answer: "Audits run the same way at every location and capture timestamped records, photos and sign-offs as the work is done, so the audit trail is complete by default and you can produce evidence for any location and date on request."
-    },
-    {
-        question: "Can we capture patient feedback by location?",
-        answer: "Yes. Survey captures patient feedback at each location and feeds the same operating picture as your audits, so sentiment and care standards sit side by side and EVA can show where one is affecting the other."
-    },
-    {
-        question: "Does it work across multiple locations?",
-        answer: "Serve First is built for multi-location healthcare. Every location reports into one operating picture, so you can compare them, see where standards are slipping and fix them, with the evidence ready when it matters."
-    },
-    {
-        question: "How does it support quality and care standards?",
-        answer: "Quality and care standards become digital checks run consistently at every location, with the results scored and compared. Where a standard slips, the corrective action is routed to an owner and tracked to proof of completion, so standards are maintained, not just monitored."        
-    },
-    {
-        question: "Can it help us prepare for an inspection?",
-        answer: "Yes. Because evidence is captured as the work is done, you have a complete, timestamped audit trail per location, so preparing for an inspection is a case of producing what is already there rather than reconstructing it."
-    }
 ]

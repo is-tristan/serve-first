@@ -265,30 +265,3 @@ export const contentGridData2 = [
     },
 ]
 
-
-export const faqData = [
-    {
-        question: "What is helpdesk software?",
-        answer: "Helpdesk software turns incoming issues into trackable tickets with an owner, a status and a history. Serve First builds tickets from feedback, ratings, failed audits and messages in one inbox, so nothing slips between a busy inbox and a busy shift."
-    },
-    {
-        question: "What can raise a ticket?",
-        answer: "Survey responses, low ratings, failed audits and inbound messages all become tickets automatically, so every issue worth resolving lands in one place rather than scattered across channels."
-    },
-    {
-        question: "How are tickets routed to the right team?",
-        answer: "Each ticket carries its context and history and is routed by survey and location, so only the right team sees it and no issue gets lost in a shared inbox."
-    },
-    {
-        question: "Can we reply without leaving the platform?",
-        answer: "Yes. You reply by email or SMS from within Serve First, with AI-drafted suggestions to speed things up, and every reply is logged against the ticket."
-    },
-    {
-        question: "Does Helpdesk keep a record of each issue?",
-        answer: "Yes. Every ticket carries a full audit trail from first contact to resolved, so you can see what happened, who handled it and how long it took."
-    },
-    {
-        question: "Does it work across multiple locations?",
-        answer: "Serve First is built for multi-location operations. Tickets from every location sit in one operating picture, so you can see resolution across your whole business, however many locations you run."
-    }
-]

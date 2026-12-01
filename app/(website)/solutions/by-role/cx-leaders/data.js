@@ -171,25 +171,3 @@ export const challengeFrameData = [
     }
 ]
 
-export const faqData = [
-    {
-        question: "What is customer experience management software?",
-        answer: "Customer experience management software helps you capture customer feedback and understand sentiment across every location. Serve First goes further than measuring: it connects each score to the operation behind it, names the cause with EVA and routes the fix to the right owner, so feedback ends in action, not another report."
-    },
-    {
-        question: "How does Serve First handle multi-location customer experience?",
-        answer: "Serve First is built for multi-location customer experience. Every location reports into one operating picture, so you can compare locations, see where experience is slipping and fix it, wherever they are. You manage every location from one view, rather than a separate report for each one."
-    },
-    {
-        question: "Is Serve First a customer feedback software or a survey tool?",
-        answer: "Serve First is customer feedback software for multi-location operators, not just a survey tool. Feedback terminals and Survey capture feedback on web, kiosk, email and SMS, then EVA reads it and points to the next actions, so you collect feedback and close the loop in one place."
-    },
-    {
-        question: "Does it do customer sentiment analysis and NPS?",
-        answer: "Yes. EVA gives you customer sentiment analysis in plain English, telling you what is driving sentiment at each location, and Serve First works as NPS software too, measuring NPS and CSAT by location and connecting each score to the cause behind it."
-    },
-    {
-        question: "What makes Serve First different from other customer experience management platforms?",
-        answer: "Most customer experience management platforms stop at dashboards and reports. Serve First turns insight into action: every signal becomes the next action, routed to an owner and tracked to proof of completion, so you can show the board that experience improved, not just that it was measured."
-    }
-]

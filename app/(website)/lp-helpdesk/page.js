@@ -3,7 +3,7 @@ import LpBanner from "@/components/screens/lp/lp-banner/lp-banner";
 import LpFeatureList from "@/components/screens/lp/lp-featured-list/lp-feature-list";
 import LogoBar from "@/components/sections/logo-bar/logo-bar";
 import Testimonials from "@/components/sections/testimonials/testimonials";
-import Faq from "@/components/sections/faq/faq";
+import FaqFromPath from "@/components/sections/faq/faq-from-path";
 import HowItWorks from "@/components/sections/how-it-works/how-it-works";
 import LpCta from "@/components/screens/lp/lp-cta/lp-cta";
 
@@ -11,8 +11,7 @@ import LpCta from "@/components/screens/lp/lp-cta/lp-cta";
 import {
     lpFeaturedListData,
     howItWorksData,
-    lpFeaturedListData2,
-    faqData,
+    lpFeaturedListData2
 } from "./data";
 
 export const metadata = {
@@ -64,10 +63,10 @@ export default function LPHelpDesk() {
 
             <Testimonials type="alt" />
 
-            <Faq
+            <FaqFromPath
+                path="/lp-helpdesk"
                 eyebrow="Common questions"
                 title="What operations teams ask us."
-                data={faqData}
                 button={null}
             />
 

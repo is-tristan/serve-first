@@ -7,7 +7,7 @@ import ModuleStats from "@/components/sections/module-stats/module-stats";
 import Testimonials from "@/components/sections/testimonials/testimonials";
 import ContentGrid from "@/components/sections/content-grid/content-grid";
 import ChallengeFrame from "@/components/sections/challenge-frame/challenge-frame";
-import FAQ from "@/components/sections/faq/faq";
+import FaqFromPath from "@/components/sections/faq/faq-from-path";
 import CtaBannerOne from "@/components/sections/cta-banners/cta-banner-1";
 
 // Data
@@ -16,12 +16,10 @@ import {
     howItWorksData,
     productHighlightData,
     moduleStatsData,
-    contentGridData,
-    faqData,
+    contentGridData
 } from "./data";
 
 import { getPageMetadata } from "@/seo/seo-map-data";
-
 
 export async function generateMetadata() {
     return getPageMetadata("/solutions/by-industry/leisure-and-hospitality");
@@ -85,11 +83,11 @@ export default function LeisureAndHospitality() {
                 colCount={4}
             />
 
-            <FAQ
+            <FaqFromPath
+                path="/solutions/by-industry/leisure-and-hospitality"
                 eyebrow="Common questions"
                 title="Guest experience<span class='colorPrimary'>,</span> answered"
                 button={null}
-                data={faqData}
             />
 
             <CtaBannerOne

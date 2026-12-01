@@ -4,18 +4,16 @@ import EvaSpotlight from "@/components/sections/eva-spotlight/eva-spotlight";
 import FeatureList from "@/components/sections/feature-list/feature-list";
 import Testimonials from "@/components/sections/testimonials/testimonials";
 import HowItWorks from "@/components/sections/how-it-works/how-it-works";
-import FAQ from "@/components/sections/faq/faq";
+import FaqFromPath from "@/components/sections/faq/faq-from-path";
 import CtaBannerOne from "@/components/sections/cta-banners/cta-banner-1";
 
 // Data
 import {
     featureListData,
-    howItWorksData,
-    faqData
+    howItWorksData
 } from "./data";
 
 import { getPageMetadata } from "@/seo/seo-map-data";
-
 
 export async function generateMetadata() {
     return getPageMetadata("/eva");
@@ -71,11 +69,11 @@ export default function Eva() {
 
             <Testimonials btnPrimary={null} />
 
-            <FAQ
+            <FaqFromPath
+                path="/eva"
                 eyebrow="Questions CX leaders ask"
                 title="EVA<span class='colorPrimary'>,</span> answered"
                 button={null}
-                data={faqData}
             />
 
             <CtaBannerOne

@@ -129,7 +129,6 @@ export const moduleStatsData = [
     }
 ]
 
-
 export const contentGridData = [
     {
         title: "Inconsistent standards",
@@ -169,29 +168,3 @@ export const contentGridData = [
     },
 ]
 
-export const faqData = [
-    {
-        question: "What is facilities management software?",
-        answer: "Facilities management software helps facilities providers run site audits, log and resolve issues and prove performance to clients across every contract. Serve First ties each check and issue to proof of completion and brings it into one operating picture you can share, so SLAs are documented rather than asserted.",
-    },
-    {
-        question: "How does it help prove SLAs to clients?",
-        answer: "Every audit and issue is tracked to proof of completion, with timestamps and sign-offs, so you can show a client exactly what was done, by whom and when, for any site and any period, without assembling it by hand."
-    },
-    {
-        question: "Can it handle issues across many sites?",
-        answer: "Yes. Helpdesk logs and tracks every issue in one place and Task management routes the work to an owner with a due date, so nothing is lost between sites and the status is visible across the contract."
-    },
-    {
-        question: "Does it replace separate reporting tools?",
-        answer: "Outcome tracking is built in. You see SLA performance, completion and trends in one operating picture, with proof of completion behind every fix, so a separate reporting tool isn't needed."
-    },
-    {
-        question: "How does it help with SLA compliance across contracts?",
-        answer: "Each contract is scored against its SLAs in one operating picture, with EVA flagging the sites and SLAs at risk, so you fix a shortfall before it becomes a breach rather than finding out at the review."
-    },
-    {
-        question: "Can it improve how we report to clients?",
-        answer: "Yes. Because every audit and issue is tied to proof of completion, a client report is a view of what already happened, the checks, the issues and the fixes, ready to share rather than assembled by hand each month."
-    }
-]

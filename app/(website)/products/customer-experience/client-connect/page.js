@@ -9,7 +9,7 @@ import ProductHighlight from "@/components/sections/product-highlight/product-hi
 import ModuleStats from "@/components/sections/module-stats/module-stats";
 import Testimonials from "@/components/sections/testimonials/testimonials";
 import ContentGrid from "@/components/sections/content-grid/content-grid";
-import FAQ from "@/components/sections/faq/faq";
+import FaqFromPath from "@/components/sections/faq/faq-from-path";
 import CtaBannerOne from "@/components/sections/cta-banners/cta-banner-1";
 
 // Data
@@ -20,8 +20,7 @@ import {
     challengeFrameData,
     productHighlightData,
     moduleStatsData,
-    contentGridData,
-    faqData
+    contentGridData
 } from "./data";
 
 import { getPageMetadata } from "@/seo/seo-map-data";
@@ -125,11 +124,11 @@ export default async function ClientConnect() {
                 data={contentGridData}
             />
 
-            <FAQ
+            <FaqFromPath
+                path="/products/customer-experience/client-connect"
                 eyebrow="Common questions"
                 title="Client Connect<span class='colorPrimary'>,</span> answered"
                 button={null}
-                data={faqData}
             />
 
             <CtaBannerOne

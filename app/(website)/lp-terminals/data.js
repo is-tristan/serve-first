@@ -121,22 +121,3 @@ export const lpFeaturedListData2 = [
     }
 ]
 
-
-export const faqData = [
-    {
-        question: "How long does setup take?",
-        answer: "Kiosks arrive ready to go. Plug in, connect to Wi-Fi, and start collecting feedback the same day."
-    },
-    {
-        question: "Will this add work for my team?",
-        answer: "No. Kiosks run on their own, and managers only hear about it when a score needs attention."
-    },
-    {
-        question: "Can the kiosk match our brand?",
-        answer: "Yes. Your logo, colors, and questions on every screen."
-    },
-    {
-        question: "What if the connection drops?",
-        answer: "Kiosks keep capturing offline and sync automatically when the connection returns, so no location is ever a blind spot."
-    }
-]
