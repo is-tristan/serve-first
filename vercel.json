@@ -17,7 +17,7 @@
         },
         {
             "source": "/reach-us",
-            "destination": "/company/contact-us",
+            "destination": "/get-a-demo",
             "permanent": true
         },
         {
@@ -27,7 +27,7 @@
         },
         {
             "source": "/get-in-touch",
-            "destination": "/company/contact-us",
+            "destination": "/get-a-demo",
             "permanent": true
         },
         {
@@ -156,8 +156,33 @@
             "permanent": true
         },
         {
+            "source": "/pricing",
+            "destination": "/get-a-demo",
+            "permanent": true
+        },
+        {
+            "source": "/about",
+            "destination": "/company/about",
+            "permanent": true
+        },
+        {
+            "source": "/about-us",
+            "destination": "/company/about",
+            "permanent": true
+        },
+        {
+            "source": "/contact",
+            "destination": "/get-a-demo",
+            "permanent": true
+        },
+        {
             "source": "/contact-us",
-            "destination": "/company/contact-us",
+            "destination": "/get-a-demo",
+            "permanent": true
+        },
+        {
+            "source": "/company/contact-us",
+            "destination": "/get-a-demo",
             "permanent": true
         },
         {
@@ -278,11 +303,6 @@
         {
             "source": "/become-a-mystery-shopper",
             "destination": "https://mysteryshopping.servefirst.ai/",
-            "permanent": true
-        },
-        {
-            "source": "/thank-you",
-            "destination": "/",
             "permanent": true
         },
         {
