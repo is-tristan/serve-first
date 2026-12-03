@@ -234,7 +234,6 @@ export async function getAllBlogs() {
 export const blogBySlugQuery = defineQuery(/* groq */ `
     *[_type == "blog" && slug.current == $slug][0] {
         _id,
-        _updatedAt,
         title,
         excerpt,
         content[] {
@@ -254,6 +253,7 @@ export const blogBySlugQuery = defineQuery(/* groq */ `
             }
         },
         publishedAt,
+        lastUpdated,
         readTime,
         "slug": slug.current,
         "category": categories[0]->title,
@@ -370,7 +370,6 @@ export async function getMedia() {
 export const mediaBySlugQuery = defineQuery(/* groq */ `
     *[_type == "media" && addExternalLink != true && slug.current == $slug][0] {
         _id,
-        _updatedAt,
         title,
         excerpt,
         addExternalLink,
@@ -392,6 +391,7 @@ export const mediaBySlugQuery = defineQuery(/* groq */ `
             }
         },
         publishedAt,
+        lastUpdated,
         readTime,
         "slug": slug.current,
         "category": categories[0]->title,

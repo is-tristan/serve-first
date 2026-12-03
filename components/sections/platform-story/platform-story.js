@@ -17,6 +17,7 @@ export default function PlatformStory({
     eyebrowColor,
     titleAlignment,
     title = "Lorem ipsum dolor sit amet, consectetur adipiscing elit",
+    titleFullStop = true,
     description = "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut et massa mi. Aliquam in hendrerit urna.",
     btn = null,
     data = platformStoryData || []
@@ -36,7 +37,7 @@ export default function PlatformStory({
 
                     {eyebrow && (<Eyebrow text={eyebrow} hasDash={true} textColor={eyebrowColor} />)}
 
-                    <Text headingClass={`sectionTitle colorPrimaryAlt`} title={title} />
+                    <Text headingClass={`sectionTitle colorPrimaryAlt`} title={title} hasFullStop={titleFullStop} />
 
                     {description && (<Text description={description} />)}
 

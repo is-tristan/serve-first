@@ -103,6 +103,27 @@ export const media = defineType({
             initialValue: () => new Date().toISOString(),
             validation: (rule) => rule.required(),
         }),
+        // Manual date for sitemap lastmod / schema.org dateModified — not Sanity _updatedAt
+        defineField({
+            name: "lastUpdated",
+            title: "Last Updated",
+            type: "datetime",
+            description: "Set when the content meaningfully changes. Used for sitemap lastmod and structured data. Leave blank to use Published At. Bulk Studio edits do not change this.",
+            hidden: hidesArticleFields,
+            validation: (rule) => rule.custom((value, context) => {
+                const publishedAt = context.document?.publishedAt
+
+                if (!value || !publishedAt) {
+                    return true
+                }
+
+                if (new Date(value) < new Date(publishedAt)) {
+                    return "Last Updated cannot be before Published At"
+                }
+
+                return true
+            }),
+        }),
         defineField({
             name: "readTime",
             title: "Read Time",

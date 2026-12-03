@@ -19,7 +19,7 @@ export function getBlogPostingSchema(blog, basePath = "/resources/blog", schemaT
             "@id": url,
         },
         datePublished: blog.publishedAt,
-        dateModified: blog._updatedAt || blog.publishedAt,
+        dateModified: blog.lastUpdated || blog.publishedAt,
         publisher: {
             "@type": "Organization",
             name: "Serve First",

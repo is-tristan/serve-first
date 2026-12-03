@@ -81,6 +81,13 @@ export const pageSeo = defineType({
             description: "Removes this page from the sitemap and tells search engines not to index it.",
             initialValue: false,
         }),
+        // Manual date for sitemap lastmod — not Sanity _updatedAt (FAQ edits would otherwise re-stamp every route)
+        defineField({
+            name: "lastUpdated",
+            title: "Last Updated",
+            type: "datetime",
+            description: "Set when the page content meaningfully changes. Used for sitemap lastmod. Leave blank to omit a lastmod from this document. FAQ-only edits should not update this.",
+        }),
         // Per-route FAQ used by the on-page accordion and FAQPage JSON-LD
         defineField({
             name: "faq",

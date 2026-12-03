@@ -8,15 +8,15 @@ const sitemapQuery = `{
     "pages": *[_type == "pageSeo" && defined(path)] {
         path,
         noIndex,
-        _updatedAt
+        lastUpdated
     },
     "blogs": *[_type == "blog" && defined(slug.current) && seo.noIndex != true] | order(publishedAt desc) {
         "slug": slug.current,
-        _updatedAt
+        "lastModified": coalesce(lastUpdated, publishedAt)
     },
     "media": *[_type == "media" && addExternalLink != true && defined(slug.current) && count(content) > 0 && seo.noIndex != true] | order(publishedAt desc) {
         "slug": slug.current,
-        _updatedAt
+        "lastModified": coalesce(lastUpdated, publishedAt)
     }
 }`
 
@@ -55,28 +55,28 @@ export default async function sitemap() {
 
     const pageSeo = Object.fromEntries(pages.map((page) => [page.path, page]))
     const listingUpdates = {
-        "/resources/blog": latestDate(...blogs.map((post) => post._updatedAt)),
-        "/resources/media": latestDate(...media.map((post) => post._updatedAt)),
+        "/resources/blog": latestDate(...blogs.map((post) => post.lastModified)),
+        "/resources/media": latestDate(...media.map((post) => post.lastModified)),
     }
 
     const staticEntries = getSitePaths()
         .filter((path) => !pageSeo[path]?.noIndex)
         .map((path) => ({
             url: getCanonicalUrl(path),
-            lastModified: latestDate(pageSeo[path]?._updatedAt, listingUpdates[path]),
+            lastModified: latestDate(pageSeo[path]?.lastUpdated, listingUpdates[path]),
             ...getRouteSettings(path),
         }))
 
     const blogEntries = blogs.map((post) => ({
         url: getCanonicalUrl(`/resources/blog/${post.slug}`),
-        lastModified: latestDate(post._updatedAt),
+        lastModified: latestDate(post.lastModified),
         changeFrequency: "monthly",
         priority: 0.5,
     }))
 
     const mediaEntries = media.map((post) => ({
         url: getCanonicalUrl(`/resources/media/${post.slug}`),
-        lastModified: latestDate(post._updatedAt),
+        lastModified: latestDate(post.lastModified),
         changeFrequency: "monthly",
         priority: 0.5,
     }))

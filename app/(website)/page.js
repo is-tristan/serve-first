@@ -56,7 +56,8 @@ export default function Home() {
 
       <PlatformStory
         eyebrow={null}
-        title="The fastest way from feedback to fixed"
+        title="Every site<span class='colorPrimary'>.</span> Every signal<span class='colorPrimary'>.</span> One clear next step<span class='colorPrimary'>.</span>"
+        titleFullStop={false}
         description={null}
         data={platformStoryData}
       />
