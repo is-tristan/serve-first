@@ -8,7 +8,7 @@ import { useRef } from "react";
 import { motion, useInView } from "motion/react";
 
 // Styles
-import styles from "@/styles/components/sections/eva-spotlight.module.scss";
+import styles from "../styles/eva-spotlight.module.scss";
 
 export default function EvaFeaturedImage({
     featuredImage,

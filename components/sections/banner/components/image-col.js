@@ -8,7 +8,7 @@ import { motion, useInView } from "motion/react";
 import Image from "next/image";
 
 // Styles
-import styles from "@/styles/components/sections/banner.module.scss";
+import styles from "../styles/banner.module.scss";
 
 export default function ImageCol({ image, imageSizing, title }) {
 

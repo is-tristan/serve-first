@@ -15,7 +15,7 @@ import Button from "@/components/handlers/buttons";
 import { exploreLabel } from "@/utils/explore-label";
 
 // Styles
-import styles from "@/styles/components/sections/industry-cards.module.scss";
+import styles from "../styles/industry-cards.module.scss";
 
 export default function IndustryCard({
     index,

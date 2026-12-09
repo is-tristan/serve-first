@@ -12,7 +12,7 @@ import "@splidejs/react-splide/css";
 import TestimonialItem from "@/components/sections/testimonials/components/testimonial-item";
 
 // Styles
-import styles from "@/styles/components/sections/testimonials.module.scss";
+import styles from "../styles/testimonials.module.scss";
 
 const setAccessibleRoles = (splide) => {
     splide.Components.Elements.list.setAttribute("role", "list");

@@ -4,8 +4,8 @@ import Text from "@/components/content/text";
 import HowItWorksItem from "@/components/sections/how-it-works/components/how-it-works-item";
 
 // Styles
-import styles from "@/styles/components/sections/feature-list.module.scss";
-import stylesAlt from "@/styles/components/sections/how-it-works.module.scss";
+import styles from "@/components/sections/feature-list/styles/feature-list.module.scss";
+import stylesAlt from "./styles/how-it-works.module.scss";
 
 // Data
 import { howItWorksData } from "@/data/how-it-works-data";

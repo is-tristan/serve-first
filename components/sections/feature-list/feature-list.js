@@ -1,11 +1,11 @@
 // Components
 import FeaturedListItem from "@/components/sections/feature-list/components/featured-list-item";
 
+// Styles
+import styles from "./styles/feature-list.module.scss";
+
 // Data
 import { featureListData } from "@/data/feature-list-data";
-
-// Styles
-import styles from "@/styles/components/sections/feature-list.module.scss";
 
 export default function FeatureList({ theme = "light", data = featureListData || [], htmlDescription = false }) {
 

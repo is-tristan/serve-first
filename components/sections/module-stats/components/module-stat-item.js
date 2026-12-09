@@ -5,7 +5,7 @@ import { useRef } from "react";
 import { motion, useInView } from "motion/react";
 
 // Styles
-import styles from "@/styles/components/sections/module-stats.module.scss";
+import styles from "../styles/module-stats.module.scss";
 
 // Utils
 import { useNumberCounter } from "@/helpers/number-counter";

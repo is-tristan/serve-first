@@ -7,7 +7,7 @@ import Checklist from "@/components/screens/lp/lp-banner/components/checklist";
 import LineDecoration from "@/components/decoration/line-decoration";
 
 // Styles
-import styles from "@/styles/components/sections/banner.module.scss";
+import styles from "@/components/sections/banner/styles/banner.module.scss";
 import lpStyles from "@/styles/components/screens/lp/lp.module.scss";
 
 export default function LpBanner({

@@ -9,7 +9,7 @@ import Image from "next/image";
 import Button from "@/components/handlers/buttons";
 
 // Styles
-import styles from "@/styles/components/sections/eva-spotlight.module.scss";
+import styles from "../styles/eva-spotlight.module.scss";
 
 export default function EvaSpotlightItem({ item = {} }) {
 

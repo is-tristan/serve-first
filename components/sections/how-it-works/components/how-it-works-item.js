@@ -12,8 +12,8 @@ import Eyebrow from "@/components/decoration/eyebrow";
 import Button from "@/components/handlers/buttons";
 
 // Styles
-import styles from "@/styles/components/sections/feature-list.module.scss";
-import stylesAlt from "@/styles/components/sections/how-it-works.module.scss";
+import styles from "@/components/sections/feature-list/styles/feature-list.module.scss";
+import stylesAlt from "../styles/how-it-works.module.scss";
 
 // Icons
 import { checkmark } from "@/utils/icons";

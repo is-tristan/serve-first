@@ -12,7 +12,7 @@ import Eyebrow from "@/components/decoration/eyebrow";
 import Button from "@/components/handlers/buttons";
 
 // Styles
-import styles from "@/styles/components/sections/feature-list.module.scss";
+import styles from "@/components/sections/feature-list/styles/feature-list.module.scss";
 
 // Icons
 import { checkmark, xCircle } from "@/utils/icons";

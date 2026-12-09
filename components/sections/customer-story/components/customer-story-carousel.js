@@ -12,7 +12,7 @@ import "@splidejs/react-splide/css";
 import CustomerStoryItem from "@/components/sections/customer-story/components/customer-story-item";
 
 // Styles
-import styles from "@/styles/components/sections/customer-story.module.scss";
+import styles from "../styles/customer-story.module.scss";
 
 // Icons
 import { chevronLeft, chevronRight } from "@/utils/icons";

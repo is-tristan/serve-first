@@ -6,7 +6,7 @@ import ImageCol from "@/components/sections/banner/components/image-col";
 import LineDecoration from "@/components/decoration/line-decoration";
 
 // Styles
-import styles from "@/styles/components/sections/banner.module.scss";
+import styles from "./styles/banner.module.scss";
 
 export default function Banner({
     eyebrow = "- Banner Component",

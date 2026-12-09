@@ -9,7 +9,7 @@ import Text from "@/components/content/text";
 import Button from "@/components/handlers/buttons";
 
 // Styles
-import styles from "@/styles/components/sections/cta-banners.module.scss";
+import styles from "./styles/cta-banners.module.scss";
 
 // Background Image
 const backgroundImage = "/backgrounds/cta-banner-2-background.svg";

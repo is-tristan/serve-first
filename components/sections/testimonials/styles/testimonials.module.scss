@@ -1,3 +1,15 @@
+.testimonialCarousel {
+    :global(.splide__slide) {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        
+        @media (width >=1024px) {
+            padding: 0 2rem;
+        }
+    }
+}
+
 .testimonialItem {
     display: flex;
     flex-flow: column nowrap;

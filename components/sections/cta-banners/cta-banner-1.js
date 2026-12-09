@@ -4,7 +4,7 @@ import Text from "@/components/content/text";
 import Button from "@/components/handlers/buttons";
 
 // Styles
-import styles from "@/styles/components/sections/cta-banners.module.scss";
+import styles from "./styles/cta-banners.module.scss";
 
 export default function CtaBannerOne({
     name = "ctaBanner1",

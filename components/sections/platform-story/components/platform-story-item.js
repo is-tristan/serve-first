@@ -12,7 +12,7 @@ import Eyebrow from "@/components/decoration/eyebrow";
 import Button from "@/components/handlers/buttons";
 
 // Styles
-import styles from "@/styles/components/sections/platform-story.module.scss";
+import styles from "../styles/platform-story.module.scss";
 
 export default function PlatformStoryItem({
     itemClass,

@@ -3,7 +3,7 @@ import Image from "next/image";
 import ReviewerInitials from "@/components/misc/reviewer-initials";
 
 // Styles
-import styles from "@/styles/components/sections/testimonials.module.scss";
+import styles from "../styles/testimonials.module.scss";
 
 // Icons
 import { starFilled, starHalf, star as starEmpty } from "@/utils/icons";

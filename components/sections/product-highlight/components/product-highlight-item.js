@@ -12,7 +12,7 @@ import Button from "@/components/handlers/buttons";
 import { exploreLabel } from "@/utils/explore-label";
 
 // Styles
-import styles from "@/styles/components/sections/product-highlight.module.scss";
+import styles from "../styles/product-highlight.module.scss";
 
 export default function ProductHighlightItem({
     index = 0,

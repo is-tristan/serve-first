@@ -15,7 +15,7 @@ import Button from "@/components/handlers/buttons";
 import { exploreLabel } from "@/utils/explore-label";
 
 // Styles
-import styles from "@/styles/components/sections/content-grid.module.scss";
+import styles from "../styles/content-grid.module.scss";
 
 // Icons
 import { clock } from "@/utils/icons";

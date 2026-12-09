@@ -3,7 +3,7 @@ import Eyebrow from "@/components/decoration/eyebrow";
 import CustomerStoryCarousel from "@/components/sections/customer-story/components/customer-story-carousel";
 
 // Styles
-import styles from "@/styles/components/sections/customer-story.module.scss";
+import styles from "./styles/customer-story.module.scss";
 
 // Data
 import { customerStoryData } from "@/data/customer-story-data";

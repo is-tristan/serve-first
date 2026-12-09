@@ -1,14 +1,17 @@
+// Components
 import TestimonialsCarousel from "@/components/sections/testimonials/components/testimonial-carousel"
 import Button from "@/components/handlers/buttons"
 
-import styles from "@/styles/components/sections/testimonials.module.scss"
+// Styles
+import styles from "./styles/testimonials.module.scss"
 
+// Queries
 import { getTestimonials } from "@/sanity/lib/queries"
 
 export default async function Testimonials({
     theme = "light",
     btnPrimary = null,
-    type="default"
+    type = "default"
 }) {
 
     const testimonials = await getTestimonials()

@@ -5,7 +5,7 @@ import EvaSpotlightItem from "@/components/sections/eva-spotlight/components/eva
 import EvaFeaturedImage from "@/components/sections/eva-spotlight/components/eva-featured-image";
 
 // Styles
-import styles from "@/styles/components/sections/eva-spotlight.module.scss";
+import styles from "./styles/eva-spotlight.module.scss";
 
 export default function EvaSpotlight({
     eyebrow = "- Eva Spotlight Component",

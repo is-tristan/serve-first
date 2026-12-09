@@ -5,7 +5,7 @@ import Button from "@/components/handlers/buttons";
 import RoleContextItem from "@/components/sections/role-context/components/role-context-item";
 
 // Styles
-import styles from "@/styles/components/sections/role-context.module.scss";
+import styles from "./styles/role-context.module.scss";
 
 // Data
 import { roleContextData } from "@/data/role-context-data";

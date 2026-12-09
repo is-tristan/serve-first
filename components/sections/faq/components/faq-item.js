@@ -5,7 +5,7 @@ import { useRef, useState } from "react";
 import { motion, useInView } from "motion/react";
 
 // Styles
-import styles from "@/styles/components/sections/faq.module.scss";
+import styles from "../styles/faq.module.scss";
 
 export default function FaqItem({
     index,

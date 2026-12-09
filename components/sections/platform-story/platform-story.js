@@ -5,7 +5,7 @@ import Button from "@/components/handlers/buttons";
 import PlatformStoryItem from "@/components/sections/platform-story/components/platform-story-item";
 
 // Styles
-import styles from "@/styles/components/sections/platform-story.module.scss";
+import styles from "./styles/platform-story.module.scss";
 
 // Data
 import { platformStoryData } from "@/data/platform-story-data";

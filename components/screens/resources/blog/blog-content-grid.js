@@ -6,7 +6,7 @@ import Eyebrow from "@/components/decoration/eyebrow"
 import Text from "@/components/content/text"
 import ContentGridItem from "@/components/sections/content-grid/components/content-grid-item"
 
-import styles from "@/styles/components/sections/content-grid.module.scss"
+import styles from "@/components/sections/content-grid/styles/content-grid.module.scss"
 import blogStyles from "@/styles/components/screens/resources/blog.module.scss"
 
 const postsPerPage = 9

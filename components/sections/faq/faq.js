@@ -5,7 +5,7 @@ import Button from "@/components/handlers/buttons";
 import FaqItem from "@/components/sections/faq/components/faq-item";
 
 // Styles
-import styles from "@/styles/components/sections/faq.module.scss";
+import styles from "./styles/faq.module.scss";
 
 // Data
 import { faqData } from "@/data/faq-data";

@@ -12,6 +12,10 @@
         display: flex;
         width: 100%;
 
+        &.footerWordOne {
+            justify-content: flex-end;
+        }
+
         &.footerWordTwo {
             justify-content: center;
         }

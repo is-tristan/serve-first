@@ -1,13 +1,13 @@
-// Data
-import { challengeFrameData } from "@/data/challenge-frame-data";
-
 // Components
 import Eyebrow from "@/components/decoration/eyebrow";
 import Text from "@/components/content/text";
 import ChallengeFrameItem from "@/components/sections/challenge-frame/components/challenge-frame-item";
 
 // Styles
-import styles from "@/styles/components/sections/challenge-frame.module.scss";
+import styles from "./styles/challenge-frame.module.scss";
+
+// Data
+import { challengeFrameData } from "@/data/challenge-frame-data";
 
 export default function ChallengeFrame({
     eyebrow = "- Challenge Frame Component",

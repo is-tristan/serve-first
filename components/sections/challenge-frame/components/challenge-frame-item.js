@@ -9,7 +9,7 @@ import Eyebrow from "@/components/decoration/eyebrow";
 import Button from "@/components/handlers/buttons";
 
 // Styles
-import styles from "@/styles/components/sections/challenge-frame.module.scss";
+import styles from "../styles/challenge-frame.module.scss";
 
 export default function ChallengeFrameItem({
     index,

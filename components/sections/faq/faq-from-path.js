@@ -1,7 +1,7 @@
 // Components
 import Faq from "@/components/sections/faq/faq";
 
-// Sanity
+// Queries
 import { getPageFaq } from "@/sanity/lib/queries";
 
 // Loads FAQ items from the matching pageSeo document for this route

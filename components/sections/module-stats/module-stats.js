@@ -5,7 +5,7 @@ import Button from "@/components/handlers/buttons";
 import ModuleStatItem from "@/components/sections/module-stats/components/module-stat-item";
 
 // Styles
-import styles from "@/styles/components/sections/module-stats.module.scss";
+import styles from "./styles/module-stats.module.scss";
 
 // Data
 import { moduleStatsData } from "@/data/module-stats-data";

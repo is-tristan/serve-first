@@ -5,7 +5,7 @@ import Text from "@/components/content/text";
 import Button from "@/components/handlers/buttons";
 
 // Styles
-import styles from "@/styles/components/sections/industry-cards.module.scss";
+import styles from "./styles/industry-cards.module.scss";
 
 // Data
 import { industryCardsData } from "@/data/industry-cards-data";

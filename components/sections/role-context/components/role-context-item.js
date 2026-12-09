@@ -9,7 +9,7 @@ import Eyebrow from "@/components/decoration/eyebrow";
 import Button from "@/components/handlers/buttons";
 
 // Styles
-import styles from "@/styles/components/sections/role-context.module.scss";
+import styles from "../styles/role-context.module.scss";
 
 export default function RoleContextItem({
     index,

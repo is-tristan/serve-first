@@ -5,7 +5,7 @@ import Button from "@/components/handlers/buttons";
 import ContentGridItem from "@/components/sections/content-grid/components/content-grid-item";
 
 // Styles
-import styles from "@/styles/components/sections/content-grid.module.scss";
+import styles from "./styles/content-grid.module.scss";
 
 // Data
 import { contentGridData } from "@/data/content-grid-data";

@@ -5,7 +5,7 @@ import FeaturedListItem from "../lp-featured-list/components/lp-featured-list-it
 import { lpFeaturedListData } from "./data/lp-featured-list-data";
 
 // Styles
-import styles from "@/styles/components/sections/feature-list.module.scss";
+import styles from "@/components/sections/feature-list/styles/feature-list.module.scss";
 
 export default function LpFeatureList({
     containerClass = undefined,

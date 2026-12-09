@@ -5,7 +5,7 @@ import Button from "@/components/handlers/buttons";
 import ProductHighlightItem from "@/components/sections/product-highlight/components/product-highlight-item";
 
 // Styles
-import styles from "@/styles/components/sections/product-highlight.module.scss";
+import styles from "./styles/product-highlight.module.scss";
 
 // Data
 import { productHighlightData } from "@/data/product-highlight-data";

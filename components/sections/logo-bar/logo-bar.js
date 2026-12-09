@@ -1,8 +1,11 @@
+// Components
 import Eyebrow from "@/components/decoration/eyebrow"
 import LogoCarousel from "@/components/sections/logo-bar/components/logo-bar-carousel"
 
-import styles from "@/styles/components/sections/logo-bar.module.scss"
+// Styles
+import styles from "./styles/logo-bar.module.scss"
 
+// Queries
 import { getLogos } from "@/sanity/lib/queries"
 
 export default async function LogoBar({

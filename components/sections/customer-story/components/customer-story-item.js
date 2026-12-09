@@ -6,7 +6,7 @@ import Button from "@/components/handlers/buttons";
 import ReviewerInitials from "@/components/misc/reviewer-initials";
 
 // Styles
-import styles from "@/styles/components/sections/customer-story.module.scss";
+import styles from "../styles/customer-story.module.scss";
 
 // Icons
 import { quoteIcon } from "@/utils/icons";
