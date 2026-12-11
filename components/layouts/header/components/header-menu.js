@@ -1,240 +1,211 @@
 "use client";
 
-// React
-import { useState } from "react";
-
-// Next
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { useState } from "react";
 
-// Data
-import { menuItemsData as data } from "@/components/layouts/header/items/menu-items-data";
-
-// Styles
+import HeaderAd from "@/components/layouts/header/components/header-ad";
+import { getMenuIcon } from "@/components/layouts/header/utils/get-menu-icon";
 import styles from "@/styles/components/layouts/header/header-desktop-menu.module.scss";
+import { chevronDown, menuArrowRight } from "@/utils/icons";
 
-// Icons
-import { chevronDown, chevronRightAlt, arrowRightShort, aiIcon } from "@/utils/icons";
+export default function HeaderMenu({ menuItems = [] }) {
+  const pathname = usePathname();
+  const [openSubmenu, setOpenSubmenu] = useState(null);
 
-// Components
-import HeaderAd from "@/components/layouts/header/components/header-ad"
+  const isActive = (href) => pathname === href;
 
-const menuAdKeys = {
-    "How it works": "howItWorks",
-    "Solutions": "solutions",
-    "Products": "products",
-    "Company": "company",
-    "Resources": "resources",
-}
+  const isSubmenuOpen = (key) => openSubmenu === key;
 
-const getAdKey = (label, submenuItem) => `${label}/${submenuItem?.label}`
+  const getItemKey = (item) => item._key || item.label;
 
-export default function HeaderMenu({ menuAds }) {
+  const handleSubmenuOpen = (item) => {
+    if (item._type === "menuLinkItem") {
+      return;
+    }
 
-    const pathname = usePathname()
-    const [openSubmenu, setOpenSubmenu] = useState(null)
-    const [selectedSubmenuItem, setSelectedSubmenuItem] = useState(null)
-    const [adKey, setAdKey] = useState(getAdKey(data[0].label, data[0].submenu?.[0]))
+    setOpenSubmenu(getItemKey(item));
+  };
 
-    const isActive = (href) => {
-        return pathname === href;
-    };
+  const handleSubmenuClose = () => {
+    setOpenSubmenu(null);
+  };
 
-    const isSubmenuOpen = (label) => {
-        return openSubmenu === label;
-    };
+  const handleSubmenuBlur = (event) => {
+    if (!event.currentTarget.contains(event.relatedTarget)) {
+      handleSubmenuClose();
+    }
+  };
 
-    const isSelectedSubmenuItem = (submenuItem) => {
-        return selectedSubmenuItem?.label === submenuItem.label;
-    };
+  const handleSubmenuToggle = (item) => {
+    const key = getItemKey(item);
+    setOpenSubmenu((current) => (current === key ? null : key));
+  };
 
-    const handleSubmenuOpen = (label) => {
-        const menuItem = data.find((menuItem) => menuItem.label === label);
-        setOpenSubmenu(label);
-        setSelectedSubmenuItem(menuItem?.submenu?.[0] ?? null);
+  return (
+    <nav
+      className={`hidden-s hidden-m hidden-l hidden-xl ${styles.desktopMenu}`}
+      data-name="desktopMenu"
+    >
+      {menuItems.map((item) => {
+        const itemKey = getItemKey(item);
+        const hasSubmenu =
+          item._type === "menuColumnsItem" || item._type === "menuCardsItem";
+        const topIcon = getMenuIcon(item.icon);
+        const submenuOpen = isSubmenuOpen(itemKey);
 
-        if (menuItem?.submenu?.length) {
-            setAdKey(getAdKey(label, menuItem.submenu[0]));
-        }
-    };
-
-    const handleSubmenuClose = () => {
-        setOpenSubmenu(null);
-        setSelectedSubmenuItem(null);
-    };
-
-    const handleSubmenuItemSelect = (submenuItem) => {
-        setSelectedSubmenuItem(submenuItem);
-        setAdKey(getAdKey(openSubmenu, submenuItem));
-    };
-
-    return (
-
-        <div className={`hidden-s hidden-m hidden-l hidden-xl ${styles.desktopMenu}`} role="navigation" data-name="desktopMenu">
-
-            {data.map((item) => {
-
-                return (
-
-                    <div
-                        className={styles.menuItemOuter}
-                        key={item.label}
-                        data-menu-item={item.label.toLowerCase().replaceAll(" ", "-")}
-                        data-active={isActive(item.href)}
-                        onMouseEnter={() => handleSubmenuOpen(item.label)}
-                        onMouseLeave={() => handleSubmenuClose()}
+        return (
+          // Hover/focus wrapper keeps the mega-menu open across trigger + panel.
+          // biome-ignore lint/a11y/noStaticElementInteractions: intentional hover menu container with keyboard via button/focus
+          <div
+            className={styles.menuItemOuter}
+            key={itemKey}
+            data-menu-item={item.label.toLowerCase().replaceAll(" ", "-")}
+            data-active={isActive(item.href)}
+            onMouseEnter={() => handleSubmenuOpen(item)}
+            onMouseLeave={handleSubmenuClose}
+            onFocus={() => handleSubmenuOpen(item)}
+            onBlur={handleSubmenuBlur}
+          >
+            {hasSubmenu
+              ? <>
+                  <div className={`${styles.menuItem} ${styles.hasSubmenu}`}>
+                    <button
+                      type="button"
+                      className={styles.menuItemLink}
+                      aria-expanded={submenuOpen}
+                      aria-haspopup="true"
+                      aria-label={`${submenuOpen ? "Close" : "Open"} ${item.label} submenu`}
+                      onClick={() => handleSubmenuToggle(item)}
                     >
+                      <span className={styles.menuItemLabel}>{item.label}</span>
 
-                        {item.submenu ? (
+                      <span
+                        className={styles.menuItemIcon}
+                        dangerouslySetInnerHTML={{ __html: chevronDown }}
+                      />
+                    </button>
+                  </div>
 
-                            <>
+                  <div
+                    className={styles.desktopSubmenu}
+                    data-submenu-open={submenuOpen}
+                    data-layout={
+                      item._type === "menuCardsItem" ? "cards" : "columns"
+                    }
+                  >
+                    <div className={styles.submenuContainer}>
+                      {item._type === "menuColumnsItem" && (
+                        <div className={styles.submenuColumns}>
+                          {item.groups?.map((group) => (
+                            <div
+                              key={group._key || group.title}
+                              className={styles.submenuColumn}
+                            >
+                              <div className={styles.submenuColumnTitle}>
+                                {group.title}
+                              </div>
 
-                                <div className={`${styles.menuItem} ${styles.hasSubmenu}`}>
+                              <div className={styles.submenuColumnLinks}>
+                                {group.links?.map((link) => (
+                                  <Link
+                                    key={link._key || link.label}
+                                    href={link.href || "#"}
+                                    className={styles.submenuColumnLink}
+                                    onClick={handleSubmenuClose}
+                                  >
+                                    <span
+                                      className={styles.submenuColumnLinkText}
+                                    >
+                                      {link.label}
+                                    </span>
 
-                                    <div key={item.label} className={`${styles.menuItemLink}`} style={{ cursor: "pointer" }} aria-label={`Open ${item.label} Submenu`}>
-
-                                        <span className={styles.menuItemLabel}>{item.label}</span>
-
-                                        <span className={styles.menuItemIcon} dangerouslySetInnerHTML={{ __html: chevronDown }} />
-
-                                    </div>
-
-                                </div>
-
-                                <div className={styles.desktopSubmenu} data-submenu-open={isSubmenuOpen(item.label)}>
-
-                                    {item.submenu && (
-
-                                        <div key={item.label} className={styles.submenuContainer}>
-
-                                            <div className={styles.submenuLeft}>
-
-                                                {item.submenu.map((submenuItem) => (
-
-                                                    submenuItem.submenu ? (
-
-                                                        <button
-                                                            key={submenuItem.label}
-                                                            type="button"
-                                                            className={styles.submenuLeftItem}
-                                                            data-submenu-item-active={isSelectedSubmenuItem(submenuItem)}
-                                                            onClick={() => handleSubmenuItemSelect(submenuItem)}
-                                                        >
-
-                                                            {submenuItem.label && (<span>{submenuItem.label}</span>)}
-
-                                                        </button>
-
-                                                    ) : (
-
-                                                        <Link
-                                                            key={submenuItem.label}
-                                                            href={submenuItem.href}
-                                                            className={styles.submenuLeftItem}
-                                                            onClick={handleSubmenuClose}
-                                                        >
-
-                                                            {submenuItem.label && (<span>{submenuItem.label}</span>)}
-
-                                                            <div className={styles.submenuLeftItemIcon} dangerouslySetInnerHTML={{ __html: chevronRightAlt }} />
-
-                                                        </Link>
-
-                                                    )
-
-                                                ))}
-
-                                            </div>
-
-                                            <div className={styles.submenuRightContainer}>
-
-                                                {item.submenu.map((submenuItem) => (
-
-                                                    <div
-                                                        key={submenuItem.label}
-                                                        className={styles.submenuRight}
-                                                        data-submenu-open={isSelectedSubmenuItem(submenuItem)}
-                                                        data-has-child-submenu={submenuItem.submenu?.length > 0}
-                                                    >
-
-                                                        {submenuItem.submenu && (
-
-                                                            <div className={styles.submenuRightContent}>
-
-                                                                <div className={styles.submenuRightTitle}>
-
-                                                                    <h3>{submenuItem.label}</h3>
-
-                                                                </div>
-
-                                                                <div className={styles.submenuRightItems}>
-
-                                                                    {submenuItem.submenu.map((nestedSubmenuItem) => (
-
-                                                                        <Link
-                                                                            key={nestedSubmenuItem.label}
-                                                                            href={nestedSubmenuItem.href}
-                                                                            className={styles.submenuRightItemLink}
-                                                                            onClick={handleSubmenuClose}
-                                                                        >
-
-                                                                            <span className={styles.submenuRightItemText}>{nestedSubmenuItem.label}</span>
-
-                                                                            <span className={styles.submenuRightItemIcon} dangerouslySetInnerHTML={{ __html: arrowRightShort }} />
-
-                                                                        </Link>
-
-                                                                    ))}
-
-                                                                </div>
-
-                                                            </div>
-
-                                                        )}
-
-                                                        {adKey === getAdKey(item.label, submenuItem) && (
-
-                                                            <HeaderAd ad={menuAds?.[menuAdKeys[item.label]]} onClick={handleSubmenuClose} />
-
-                                                        )}
-
-                                                    </div>
-
-                                                ))}
-
-                                            </div>
-
-                                        </div>
-
-                                    )}
-
-                                </div>
-
-                            </>
-
-                        ) : (
-
-                            <div className={`${styles.menuItem}`}>
-
-                                <Link href={item.href} key={item.label} className={styles.menuItemLink} onClick={handleSubmenuClose}>
-
-                                    <span className={styles.menuItemLabel}>{item.label}</span>
-
-                                    {item.icon && (<span className={styles.menuItemIcon} dangerouslySetInnerHTML={{ __html: item.icon }} />)}
-
-                                </Link>
-
+                                    <span
+                                      className={styles.submenuColumnLinkIcon}
+                                      dangerouslySetInnerHTML={{
+                                        __html: menuArrowRight,
+                                      }}
+                                    />
+                                  </Link>
+                                ))}
+                              </div>
                             </div>
+                          ))}
+                        </div>
+                      )}
 
-                        )}
+                      {item._type === "menuCardsItem" && (
+                        <div className={styles.submenuCards}>
+                          {item.cards?.map((card) => {
+                            const cardIcon = getMenuIcon(card.icon);
 
+                            return (
+                              <Link
+                                key={card._key || card.label}
+                                href={card.href || "#"}
+                                className={styles.submenuCard}
+                                onClick={handleSubmenuClose}
+                              >
+                                <div className={styles.submenuCardHeader}>
+                                  {cardIcon && (
+                                    <span
+                                      className={styles.submenuCardIcon}
+                                      dangerouslySetInnerHTML={{
+                                        __html: cardIcon,
+                                      }}
+                                    />
+                                  )}
+
+                                  <span className={styles.submenuCardTitle}>
+                                    {card.label}
+                                  </span>
+                                </div>
+
+                                <div className={styles.submenuCardBody}>
+                                  {card.description && (
+                                    <p
+                                      className={styles.submenuCardDescription}
+                                    >
+                                      {card.description}
+                                    </p>
+                                  )}
+
+                                  <span
+                                    className={styles.submenuCardArrow}
+                                    dangerouslySetInnerHTML={{
+                                      __html: menuArrowRight,
+                                    }}
+                                  />
+                                </div>
+                              </Link>
+                            );
+                          })}
+                        </div>
+                      )}
+
+                      <HeaderAd ad={item.advert} onClick={handleSubmenuClose} />
                     </div>
+                  </div>
+                </>
+              : <div className={styles.menuItem}>
+                  <Link
+                    href={item.href || "#"}
+                    className={styles.menuItemLink}
+                    onClick={handleSubmenuClose}
+                  >
+                    <span className={styles.menuItemLabel}>{item.label}</span>
 
-                );
-            })}
-
-        </div>
-
-    )
-
+                    {topIcon && (
+                      <span
+                        className={styles.menuItemIcon}
+                        dangerouslySetInnerHTML={{ __html: topIcon }}
+                      />
+                    )}
+                  </Link>
+                </div>}
+          </div>
+        );
+      })}
+    </nav>
+  );
 }

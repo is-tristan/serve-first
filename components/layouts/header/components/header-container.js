@@ -1,4 +1,5 @@
-import { getMenuAds } from "@/sanity/lib/queries"
+import { getNavigation } from "@/sanity/lib/queries"
+import { resolveMenuItems } from "@/components/layouts/header/items/menu-items-data"
 
 import styles from "@/styles/components/layouts/header/header.module.scss"
 
@@ -8,7 +9,8 @@ import HeaderActions from "@/components/layouts/header/components/header-actions
 
 export default async function HeaderContainer() {
 
-    const menuAds = await getMenuAds()
+    const navigation = await getNavigation()
+    const menuItems = resolveMenuItems(navigation)
 
     return (
 
@@ -16,9 +18,9 @@ export default async function HeaderContainer() {
 
             <HeaderLogo />
 
-            <HeaderMenu menuAds={menuAds} />
+            <HeaderMenu menuItems={menuItems} />
 
-            <HeaderActions menuAds={menuAds} />
+            <HeaderActions menuItems={menuItems} />
 
         </div>
 

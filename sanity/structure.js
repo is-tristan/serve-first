@@ -6,29 +6,20 @@ import { MenuIcon } from "@sanity/icons/Menu"
 import { SearchIcon } from "@sanity/icons/Search"
 import { StarIcon } from "@sanity/icons/Star"
 
-const structuredTypes = ["menuAds", "blog", "media", "author", "category", "tag", "testimonial", "logo", "pageSeo"]
+const structuredTypes = ["navigation", "blog", "media", "author", "category", "tag", "testimonial", "logo", "pageSeo"]
 
 export const structure = (S, context) =>
     S.list()
         .title("Content")
         .items([
             S.listItem()
-                .title("Menu")
+                .title("Navigation")
                 .icon(MenuIcon)
                 .child(
-                    S.list()
-                        .title("Menu")
-                        .items([
-                            S.listItem()
-                                .title("Menu Ads")
-                                .icon(ImageIcon)
-                                .child(
-                                    S.document()
-                                        .schemaType("menuAds")
-                                        .documentId("menuAds")
-                                        .title("Menu Ads")
-                                ),
-                        ])
+                    S.document()
+                        .schemaType("navigation")
+                        .documentId("navigation")
+                        .title("Navigation")
                 ),
             S.listItem()
                 .title("Posts")

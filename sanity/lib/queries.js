@@ -1,16 +1,11 @@
-import { defineQuery } from "next-sanity"
+import { defineQuery } from "next-sanity";
 
-import { sanityFetch } from "@/sanity/lib/live"
+import { sanityFetch } from "@/sanity/lib/live";
 
-const menuAdProjection = /* groq */ `
+const menuAdvertProjection = /* groq */ `
     image {
         asset->{
-            _id,
-            url,
-            metadata {
-                lqip,
-                dimensions
-            }
+            _id
         },
         hotspot,
         crop,
@@ -20,34 +15,52 @@ const menuAdProjection = /* groq */ `
     description,
     link,
     linkText
-`
+`;
 
-export const menuAdsQuery = defineQuery(/* groq */ `
-    *[_type == "menuAds"][0]{
-        howItWorks {
-            ${menuAdProjection}
-        },
-        solutions {
-            ${menuAdProjection}
-        },
-        products {
-            ${menuAdProjection}
-        },
-        company {
-            ${menuAdProjection}
-        },
-        resources {
-            ${menuAdProjection}
+export const navigationQuery = defineQuery(/* groq */ `
+    *[_id == "navigation"][0]{
+        items[]{
+            _key,
+            _type,
+            label,
+            href,
+            icon,
+            _type == "menuColumnsItem" => {
+                groups[]{
+                    _key,
+                    title,
+                    links[]{
+                        _key,
+                        label,
+                        href
+                    }
+                },
+                advert {
+                    ${menuAdvertProjection}
+                }
+            },
+            _type == "menuCardsItem" => {
+                cards[]{
+                    _key,
+                    label,
+                    href,
+                    description,
+                    icon
+                },
+                advert {
+                    ${menuAdvertProjection}
+                }
+            }
         }
     }
-`)
+`);
 
-export async function getMenuAds() {
-    const { data } = await sanityFetch({
-        query: menuAdsQuery,
-    })
+export async function getNavigation() {
+  const { data } = await sanityFetch({
+    query: navigationQuery,
+  });
 
-    return data
+  return data;
 }
 
 export const pageSeoQuery = defineQuery(/* groq */ `
@@ -56,16 +69,16 @@ export const pageSeoQuery = defineQuery(/* groq */ `
         description,
         noIndex
     }
-`)
+`);
 
 export async function getPageSeo(path) {
-    const { data } = await sanityFetch({
-        query: pageSeoQuery,
-        params: { path },
-        stega: false,
-    })
+  const { data } = await sanityFetch({
+    query: pageSeoQuery,
+    params: { path },
+    stega: false,
+  });
 
-    return data
+  return data;
 }
 
 export const pageHeadingsQuery = defineQuery(/* groq */ `
@@ -73,22 +86,22 @@ export const pageHeadingsQuery = defineQuery(/* groq */ `
         path,
         h1
     }
-`)
+`);
 
 export async function getPageHeadings() {
-    const { data } = await sanityFetch({
-        query: pageHeadingsQuery,
-        stega: false,
-    })
+  const { data } = await sanityFetch({
+    query: pageHeadingsQuery,
+    stega: false,
+  });
 
-    return data
+  return data;
 }
 
 const pageFaqProjection = /* groq */ `
     _key,
     question,
     answer
-`
+`;
 
 export const pageFaqQuery = defineQuery(/* groq */ `
     *[_type == "pageSeo" && path == $path][0]{
@@ -96,15 +109,15 @@ export const pageFaqQuery = defineQuery(/* groq */ `
             ${pageFaqProjection}
         }
     }
-`)
+`);
 
 export async function getPageFaq(path) {
-    const { data } = await sanityFetch({
-        query: pageFaqQuery,
-        params: { path },
-    })
+  const { data } = await sanityFetch({
+    query: pageFaqQuery,
+    params: { path },
+  });
 
-    return data?.faq?.filter((item) => item?.question && item?.answer) || []
+  return data?.faq?.filter((item) => item?.question && item?.answer) || [];
 }
 
 export const pageFaqsQuery = defineQuery(/* groq */ `
@@ -114,18 +127,18 @@ export const pageFaqsQuery = defineQuery(/* groq */ `
             ${pageFaqProjection}
         }
     }
-`)
+`);
 
 export async function getPageFaqs() {
-    const { data } = await sanityFetch({
-        query: pageFaqsQuery,
-        stega: false,
-    })
+  const { data } = await sanityFetch({
+    query: pageFaqsQuery,
+    stega: false,
+  });
 
-    return (data || []).map((page) => ({
-        path: page.path,
-        faq: (page.faq || []).filter((item) => item?.question && item?.answer),
-    }))
+  return (data || []).map((page) => ({
+    path: page.path,
+    faq: (page.faq || []).filter((item) => item?.question && item?.answer),
+  }));
 }
 
 export const blogsQuery = defineQuery(/* groq */ `
@@ -150,14 +163,14 @@ export const blogsQuery = defineQuery(/* groq */ `
             alt
         }
     }
-`)
+`);
 
 export async function getBlogs() {
-    const { data } = await sanityFetch({
-        query: blogsQuery,
-    })
+  const { data } = await sanityFetch({
+    query: blogsQuery,
+  });
 
-    return data
+  return data;
 }
 
 export const relatedBlogsQuery = defineQuery(/* groq */ `
@@ -188,15 +201,20 @@ export const relatedBlogsQuery = defineQuery(/* groq */ `
             alt
         }
     } | order(relevance desc, publishedAt desc) [0...3]
-`)
+`);
 
-export async function getRelatedBlogs({ path = "", tags = [], categories = [], terms = [] }) {
-    const { data } = await sanityFetch({
-        query: relatedBlogsQuery,
-        params: { path, tags, categories, terms },
-    })
+export async function getRelatedBlogs({
+  path = "",
+  tags = [],
+  categories = [],
+  terms = [],
+}) {
+  const { data } = await sanityFetch({
+    query: relatedBlogsQuery,
+    params: { path, tags, categories, terms },
+  });
 
-    return data
+  return data;
 }
 
 export const allBlogsQuery = defineQuery(/* groq */ `
@@ -221,14 +239,14 @@ export const allBlogsQuery = defineQuery(/* groq */ `
             alt
         }
     }
-`)
+`);
 
 export async function getAllBlogs() {
-    const { data } = await sanityFetch({
-        query: allBlogsQuery,
-    })
+  const { data } = await sanityFetch({
+    query: allBlogsQuery,
+  });
 
-    return data
+  return data;
 }
 
 export const blogBySlugQuery = defineQuery(/* groq */ `
@@ -316,15 +334,15 @@ export const blogBySlugQuery = defineQuery(/* groq */ `
             }
         }
     }
-`)
+`);
 
 export async function getBlogBySlug(slug) {
-    const { data } = await sanityFetch({
-        query: blogBySlugQuery,
-        params: { slug },
-    })
+  const { data } = await sanityFetch({
+    query: blogBySlugQuery,
+    params: { slug },
+  });
 
-    return data
+  return data;
 }
 
 const mediaCardProjection = /* groq */ `
@@ -351,20 +369,20 @@ const mediaCardProjection = /* groq */ `
         crop,
         alt
     }
-`
+`;
 
 export const mediaQuery = defineQuery(/* groq */ `
     *[_type == "media"] | order(publishedAt desc) {
         ${mediaCardProjection}
     }
-`)
+`);
 
 export async function getMedia() {
-    const { data } = await sanityFetch({
-        query: mediaQuery,
-    })
+  const { data } = await sanityFetch({
+    query: mediaQuery,
+  });
 
-    return data
+  return data;
 }
 
 export const mediaBySlugQuery = defineQuery(/* groq */ `
@@ -437,15 +455,15 @@ export const mediaBySlugQuery = defineQuery(/* groq */ `
             ${mediaCardProjection}
         }
     }
-`)
+`);
 
 export async function getMediaBySlug(slug) {
-    const { data } = await sanityFetch({
-        query: mediaBySlugQuery,
-        params: { slug },
-    })
+  const { data } = await sanityFetch({
+    query: mediaBySlugQuery,
+    params: { slug },
+  });
 
-    return data
+  return data;
 }
 
 export const testimonialsQuery = defineQuery(/* groq */ `
@@ -467,14 +485,14 @@ export const testimonialsQuery = defineQuery(/* groq */ `
             }
         }
     }
-`)
+`);
 
 export async function getTestimonials() {
-    const { data } = await sanityFetch({
-        query: testimonialsQuery,
-    })
+  const { data } = await sanityFetch({
+    query: testimonialsQuery,
+  });
 
-    return data
+  return data;
 }
 
 export const logosQuery = defineQuery(/* groq */ `
@@ -493,12 +511,12 @@ export const logosQuery = defineQuery(/* groq */ `
             }
         }
     }
-`)
+`);
 
 export async function getLogos() {
-    const { data } = await sanityFetch({
-        query: logosQuery,
-    })
+  const { data } = await sanityFetch({
+    query: logosQuery,
+  });
 
-    return data
+  return data;
 }

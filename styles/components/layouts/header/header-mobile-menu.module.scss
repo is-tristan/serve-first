@@ -7,10 +7,13 @@
     align-items: center;
     width: 2.5rem;
     height: 2.5rem;
+    padding: 0;
+    border: 0;
     background: var(--lightAlt);
     border-radius: 0.5rem;
     cursor: pointer;
     position: relative;
+    appearance: none;
 
     @media (width >=1024px) {
         width: 3rem;
@@ -229,7 +232,15 @@
 .mobileSubmenuItem {
     display: flex;
     flex-flow: column nowrap;
-    gap: 1rem;
+    gap: 0.5rem;
+}
+
+.mobileSubmenuItemDescription {
+    margin: 0;
+    padding-left: 3.25rem;
+    font-size: 0.75rem;
+    line-height: 1.35;
+    color: rgba(var(--lightRgb), 0.7);
 }
 
 .mobileSubmenuItemLink,
@@ -410,12 +421,16 @@
     margin: auto;
     width: 100%;
     height: 100%;
+    padding: 0;
+    border: 0;
+    appearance: none;
     background: rgba(var(--primaryAltRgb), 0.5);
     backdrop-filter: blur(10px);
     transition: var(--ease);
     opacity: 0;
     visibility: hidden;
-    pointer-events: click-only;
+    pointer-events: none;
+    cursor: pointer;
 
     &[data-toggled="true"] {
         opacity: 1;

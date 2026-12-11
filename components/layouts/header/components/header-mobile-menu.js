@@ -1,224 +1,256 @@
 "use client";
 
-// React
-import { useEffect, useState } from "react";
-
 // Next
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-
-// Styles
-import styles from "@/styles/components/layouts/header/header-mobile-menu.module.scss";
-
-// Data
-import { menuItemsData as data } from "@/components/layouts/header/items/menu-items-data";
-
-// Icons
-import { logo, closeIcon, chevronDown } from "@/utils/icons";
-
+// React
+import { useEffect, useState } from "react";
 // Components
 import HeaderAd from "@/components/layouts/header/components/header-ad";
+// Utils
+import { getMenuIcon } from "@/components/layouts/header/utils/get-menu-icon";
+// Styles
+import styles from "@/styles/components/layouts/header/header-mobile-menu.module.scss";
+// Icons
+import { chevronDown, closeIcon, logo } from "@/utils/icons";
 
-const menuAdKeys = {
-    "How it works": "howItWorks",
-    "Solutions": "solutions",
-    "Products": "products",
-    "Company": "company",
-    "Resources": "resources",
-};
+export default function HeaderMobileMenu({
+  isOpen = false,
+  onClose,
+  menuItems = [],
+}) {
+  const pathname = usePathname();
+  const [openSubmenu, setOpenSubmenu] = useState(null);
+  const [openNestedSubmenu, setOpenNestedSubmenu] = useState(null);
 
-export default function HeaderMobileMenu({ isOpen = false, onClose, menuAds }) {
+  const isActive = (href) => pathname === href;
 
-    const pathname = usePathname();
-    const [openSubmenu, setOpenSubmenu] = useState(null);
-    const [openNestedSubmenu, setOpenNestedSubmenu] = useState(null);
-    const [adSubmenu, setAdSubmenu] = useState(null);
+  const getItemKey = (item) => item._key || item.label;
 
-    const isActive = (href) => {
-        return pathname === href;
-    };
+  const isSubmenuOpen = (item) => openSubmenu === getItemKey(item);
 
-    const isSubmenuOpen = (label) => {
-        return openSubmenu === label;
-    };
+  const isNestedSubmenuOpen = (group) =>
+    openNestedSubmenu === (group._key || group.title);
 
-    const isNestedSubmenuOpen = (submenuItem) => {
-        return openNestedSubmenu === submenuItem.label;
-    };
+  const handleSubmenuToggle = (item) => {
+    const key = getItemKey(item);
+    setOpenSubmenu((current) => (current === key ? null : key));
+    setOpenNestedSubmenu(null);
+  };
 
-    const handleSubmenuToggle = (label) => {
-        setOpenSubmenu((current) => (current === label ? null : label));
-        setOpenNestedSubmenu(null);
+  const handleNestedSubmenuToggle = (group) => {
+    const key = group._key || group.title;
+    setOpenNestedSubmenu((current) => (current === key ? null : key));
+  };
 
-        if (openSubmenu !== label) {
-            setAdSubmenu(label);
-        }
-    };
+  const handleLinkClick = () => {
+    onClose();
+    setOpenSubmenu(null);
+    setOpenNestedSubmenu(null);
+  };
 
-    const handleNestedSubmenuToggle = (submenuItem) => {
-        setOpenNestedSubmenu((current) => (current === submenuItem.label ? null : submenuItem.label));
-    };
+  useEffect(() => {
+    if (!isOpen) {
+      setOpenSubmenu(null);
+      setOpenNestedSubmenu(null);
+    }
+  }, [isOpen]);
 
-    const handleLinkClick = () => {
-        onClose();
-        setOpenSubmenu(null);
-        setOpenNestedSubmenu(null);
-    };
+  return (
+    <>
+      <nav
+        className={`hidden-xxl ${styles.mobileMenu}`}
+        data-toggled={isOpen}
+        data-name="mobileMenu"
+      >
+        <div className={styles.mobileMenuHeader}>
+          <Link
+            href="/"
+            className={styles.mobileMenuLogo}
+            aria-label="Home"
+            dangerouslySetInnerHTML={{ __html: logo }}
+          />
 
-    useEffect(() => {
-        if (!isOpen) {
-            setOpenSubmenu(null);
-            setOpenNestedSubmenu(null);
-        }
-    }, [isOpen]);
+          <button
+            type="button"
+            className={`${styles.mobileMenuToggle} ${styles.mobileMenuClose}`}
+            onClick={onClose}
+            aria-label="Close menu"
+            dangerouslySetInnerHTML={{ __html: closeIcon }}
+          />
+        </div>
 
-    return (
+        <div className={styles.mobileMenuItems}>
+          {menuItems.map((item) => {
+            const itemKey = getItemKey(item);
+            const hasSubmenu =
+              item._type === "menuColumnsItem" ||
+              item._type === "menuCardsItem";
+            const topIcon = getMenuIcon(item.icon);
 
-        <>
+            return (
+              <div
+                key={itemKey}
+                className={styles.mobileMenuItem}
+                data-menu-item={item.label.toLowerCase().replaceAll(" ", "-")}
+                data-active={isActive(item.href)}
+              >
+                {hasSubmenu
+                  ? <>
+                      <button
+                        type="button"
+                        className={styles.mobileMenuItemToggle}
+                        data-submenu-open={isSubmenuOpen(item)}
+                        aria-expanded={isSubmenuOpen(item)}
+                        onClick={() => handleSubmenuToggle(item)}
+                      >
+                        <span className={styles.menuItemLabel}>
+                          {item.label}
+                        </span>
 
-            <div className={`hidden-xxl ${styles.mobileMenu}`} data-toggled={isOpen} role="navigation" data-name="mobileMenu">
+                        <span
+                          className={styles.mobileMenuItemIcon}
+                          dangerouslySetInnerHTML={{ __html: chevronDown }}
+                        />
+                      </button>
 
-                <div className={styles.mobileMenuHeader}>
+                      <div
+                        className={styles.mobileSubmenu}
+                        data-submenu-open={isSubmenuOpen(item)}
+                      >
+                        {item._type === "menuColumnsItem" &&
+                          item.groups?.map((group) => (
+                            <div
+                              key={group._key || group.title}
+                              className={styles.mobileSubmenuItem}
+                            >
+                              <button
+                                type="button"
+                                className={styles.mobileSubmenuItemToggle}
+                                data-submenu-open={isNestedSubmenuOpen(group)}
+                                aria-expanded={isNestedSubmenuOpen(group)}
+                                data-menu-item={(group.title || "")
+                                  .toLowerCase()
+                                  .replaceAll(" ", "-")}
+                                onClick={() => handleNestedSubmenuToggle(group)}
+                              >
+                                <span>{group.title}</span>
 
-                    <Link href="/" className={styles.mobileMenuLogo} aria-label="Home" dangerouslySetInnerHTML={{ __html: logo }} />
+                                <span
+                                  className={styles.mobileSubmenuItemChevron}
+                                  dangerouslySetInnerHTML={{
+                                    __html: chevronDown,
+                                  }}
+                                />
+                              </button>
 
-                    <span className={`${styles.mobileMenuToggle} ${styles.mobileMenuClose}`} onClick={onClose} dangerouslySetInnerHTML={{ __html: closeIcon }} />
-
-                </div>
-
-                <div className={styles.mobileMenuItems}>
-
-                    {data.map((item) => (
-
-                        <div
-                            key={item.label}
-                            className={styles.mobileMenuItem}
-                            data-menu-item={item.label.toLowerCase().replaceAll(" ", "-")}
-                            data-active={isActive(item.href)}
-                        >
-
-                            {item.submenu ? (
-
-                                <>
-
-                                    <button
-                                        type="button"
-                                        className={styles.mobileMenuItemToggle}
-                                        data-submenu-open={isSubmenuOpen(item.label)}
-                                        onClick={() => handleSubmenuToggle(item.label)}
+                              <div
+                                className={styles.mobileNestedSubmenu}
+                                data-submenu-open={isNestedSubmenuOpen(group)}
+                              >
+                                <div
+                                  className={styles.mobileNestedSubmenuItems}
+                                >
+                                  {group.links?.map((link) => (
+                                    <Link
+                                      key={link._key || link.label}
+                                      href={link.href || "#"}
+                                      className={
+                                        styles.mobileNestedSubmenuItemLink
+                                      }
+                                      onClick={handleLinkClick}
                                     >
+                                      <span
+                                        className={
+                                          styles.mobileNestedSubmenuItemText
+                                        }
+                                      >
+                                        {link.label}
+                                      </span>
+                                    </Link>
+                                  ))}
+                                </div>
+                              </div>
+                            </div>
+                          ))}
 
-                                        <span className={styles.menuItemLabel}>{item.label}</span>
+                        {item._type === "menuCardsItem" &&
+                          item.cards?.map((card) => {
+                            const cardIcon = getMenuIcon(card.icon);
 
-                                        <span className={styles.mobileMenuItemIcon} dangerouslySetInnerHTML={{ __html: chevronDown }} />
+                            return (
+                              <div
+                                key={card._key || card.label}
+                                className={styles.mobileSubmenuItem}
+                              >
+                                <Link
+                                  href={card.href || "#"}
+                                  className={styles.mobileSubmenuItemLink}
+                                  data-menu-item={card.label
+                                    .toLowerCase()
+                                    .replaceAll(" ", "-")}
+                                  onClick={handleLinkClick}
+                                >
+                                  {cardIcon && (
+                                    <div
+                                      className={styles.mobileSubmenuItemIcon}
+                                      dangerouslySetInnerHTML={{
+                                        __html: cardIcon,
+                                      }}
+                                    />
+                                  )}
 
-                                    </button>
-
-                                    <div className={styles.mobileSubmenu} data-submenu-open={isSubmenuOpen(item.label)}>
-
-                                        {item.submenu.map((submenuItem) => (
-
-                                            <div key={submenuItem.label} className={styles.mobileSubmenuItem}>
-
-                                                {submenuItem.submenu ? (
-
-                                                    <>
-
-                                                        <button
-                                                            type="button"
-                                                            className={styles.mobileSubmenuItemToggle}
-                                                            data-submenu-open={isNestedSubmenuOpen(submenuItem)}
-                                                            data-menu-item={submenuItem.label.toLowerCase().replaceAll(" ", "-")}
-                                                            onClick={() => handleNestedSubmenuToggle(submenuItem)}
-                                                        >
-
-                                                            {submenuItem.icon && (<div className={styles.mobileSubmenuItemIcon} dangerouslySetInnerHTML={{ __html: submenuItem.icon }} />)}
-
-                                                            <span>{submenuItem.label}</span>
-
-                                                            <span className={styles.mobileSubmenuItemChevron} dangerouslySetInnerHTML={{ __html: chevronDown }} />
-
-                                                        </button>
-
-                                                        <div className={styles.mobileNestedSubmenu} data-submenu-open={isNestedSubmenuOpen(submenuItem)}>
-
-                                                            <div className={styles.mobileNestedSubmenuItems}>
-
-                                                                {submenuItem.submenu.map((nestedSubmenuItem) => (
-
-                                                                    <Link
-                                                                        key={nestedSubmenuItem.label}
-                                                                        href={nestedSubmenuItem.href}
-                                                                        className={styles.mobileNestedSubmenuItemLink}
-                                                                        onClick={handleLinkClick}
-                                                                    >
-
-                                                                        <span className={styles.mobileNestedSubmenuItemText}>{nestedSubmenuItem.label}</span>
-
-                                                                    </Link>
-
-                                                                ))}
-
-                                                            </div>
-
-                                                        </div>
-
-                                                    </>
-
-                                                ) : (
-
-                                                    <Link href={submenuItem.href} className={styles.mobileSubmenuItemLink} data-menu-item={submenuItem.label.toLowerCase().replaceAll(" ", "-")} onClick={handleLinkClick}>
-
-                                                        {submenuItem.icon && (<div className={styles.mobileSubmenuItemIcon} dangerouslySetInnerHTML={{ __html: submenuItem.icon }} />)}
-
-                                                        <span>{submenuItem.label}</span>
-
-                                                    </Link>
-
-                                                )}
-
-                                            </div>
-
-                                        ))}
-
-                                        {adSubmenu === item.label && menuAds?.[menuAdKeys[item.label]] && (
-
-                                            <div className={styles.mobileMenuAd} onClick={handleLinkClick}>
-
-                                                <HeaderAd ad={menuAds[menuAdKeys[item.label]]} />
-
-                                            </div>
-
-                                        )}
-
-                                    </div>
-
-                                </>
-
-                            ) : (
-
-                                <Link href={item.href} className={styles.mobileMenuItemLink} onClick={handleLinkClick}>
-
-                                    <span className={styles.menuItemLabel}>{item.label}</span>
-
-                                    {item.icon && (<div className={styles.mobileMenuItemIcon} dangerouslySetInnerHTML={{ __html: item.icon }} />)}
-
+                                  <span>{card.label}</span>
                                 </Link>
 
-                            )}
+                                {card.description && (
+                                  <p
+                                    className={
+                                      styles.mobileSubmenuItemDescription
+                                    }
+                                  >
+                                    {card.description}
+                                  </p>
+                                )}
+                              </div>
+                            );
+                          })}
 
-                        </div>
+                        {item.advert && (
+                          <div className={styles.mobileMenuAd}>
+                            <HeaderAd ad={item.advert} onClick={handleLinkClick} />
+                          </div>
+                        )}
+                      </div>
+                    </>
+                  : <Link
+                      href={item.href || "#"}
+                      className={styles.mobileMenuItemLink}
+                      onClick={handleLinkClick}
+                    >
+                      <span className={styles.menuItemLabel}>{item.label}</span>
 
-                    ))}
+                      {topIcon && (
+                        <div
+                          className={styles.mobileMenuItemIcon}
+                          dangerouslySetInnerHTML={{ __html: topIcon }}
+                        />
+                      )}
+                    </Link>}
+              </div>
+            );
+          })}
+        </div>
+      </nav>
 
-                </div>
-
-            </div>
-
-            <div className={`hidden-xxl ${styles.mobileMenuBackdrop}`} onClick={onClose} data-toggled={isOpen} />
-
-        </>
-
-    )
-
+      <button
+        type="button"
+        className={`hidden-xxl ${styles.mobileMenuBackdrop}`}
+        onClick={onClose}
+        data-toggled={isOpen}
+        aria-label="Close menu"
+        tabIndex={isOpen ? 0 : -1}
+      />
+    </>
+  );
 }
