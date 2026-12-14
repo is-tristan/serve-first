@@ -3,7 +3,7 @@
 import { useLenis } from "lenis/react"
 import Link from "next/link"
 import { usePathname } from "next/navigation"
-import { useEffect, useState } from "react"
+import { useEffect, useRef, useState } from "react"
 
 import HeaderAd from "@/components/layouts/header/components/header-ad"
 import { getMenuIcon } from "@/components/layouts/header/utils/get-menu-icon"
@@ -17,6 +17,8 @@ export default function HeaderMobileMenu({ isOpen = false, onClose, menuItems = 
 
     const pathname = usePathname()
     const lenis = useLenis()
+    const rootPanelRef = useRef(null)
+    const sectionPanelRef = useRef(null)
     const [activeSectionKey, setActiveSectionKey] = useState(null)
 
     const getItemKey = (item) => item._key || item.label
@@ -29,10 +31,18 @@ export default function HeaderMobileMenu({ isOpen = false, onClose, menuItems = 
 
     const handleOpenSection = (item) => {
         setActiveSectionKey(getItemKey(item))
+
+        if (sectionPanelRef.current) {
+            sectionPanelRef.current.scrollTop = 0
+        }
     }
 
     const handleBack = () => {
         setActiveSectionKey(null)
+
+        if (rootPanelRef.current) {
+            rootPanelRef.current.scrollTop = 0
+        }
     }
 
     const handleLinkClick = () => {
@@ -54,6 +64,14 @@ export default function HeaderMobileMenu({ isOpen = false, onClose, menuItems = 
         html.style.overflow = "hidden"
         body.style.overflow = "hidden"
         lenis?.stop()
+
+        if (rootPanelRef.current) {
+            rootPanelRef.current.scrollTop = 0
+        }
+
+        if (sectionPanelRef.current) {
+            sectionPanelRef.current.scrollTop = 0
+        }
 
         const handleKeyDown = (event) => {
             if (event.key === "Escape") {
@@ -80,6 +98,7 @@ export default function HeaderMobileMenu({ isOpen = false, onClose, menuItems = 
                 data-toggled={isOpen}
                 data-view={activeSection ? "section" : "root"}
                 data-name="mobileMenu"
+                data-lenis-prevent
                 aria-hidden={!isOpen}
                 inert={!isOpen ? true : undefined}
             >
@@ -120,8 +139,10 @@ export default function HeaderMobileMenu({ isOpen = false, onClose, menuItems = 
                 <div className={styles.mobileMenuPanels}>
 
                     <div
+                        ref={rootPanelRef}
                         className={styles.mobileMenuPanel}
                         data-panel="root"
+                        data-lenis-prevent
                         aria-hidden={!!activeSection}
                         inert={activeSection ? true : undefined}
                     >
@@ -209,8 +230,10 @@ export default function HeaderMobileMenu({ isOpen = false, onClose, menuItems = 
                     </div>
 
                     <div
+                        ref={sectionPanelRef}
                         className={styles.mobileMenuPanel}
                         data-panel="section"
+                        data-lenis-prevent
                         aria-hidden={!activeSection}
                         inert={!activeSection ? true : undefined}
                     >

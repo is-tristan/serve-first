@@ -93,6 +93,7 @@ export default function HeaderMenu({ menuItems = [] }) {
                     data-layout={
                       item._type === "menuCardsItem" ? "cards" : "columns"
                     }
+                    data-lenis-prevent
                   >
                     <div className={styles.submenuContainer}>
                       {item._type === "menuColumnsItem" && (

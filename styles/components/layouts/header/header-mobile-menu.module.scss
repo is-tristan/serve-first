@@ -161,10 +161,13 @@
     left: 0;
     width: 100%;
     height: 100%;
-    overflow: hidden auto;
+    overflow-x: hidden;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
+    touch-action: pan-y;
     padding: 1.5rem 1.5rem 0;
     transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1);
-    will-change: transform;
 
     &[data-panel="root"] {
         transform: translateX(0);
