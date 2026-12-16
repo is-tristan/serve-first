@@ -74,7 +74,7 @@ export const explore = {
   items: [
     {
       label: "Careers",
-      href: "https://www.careers-page.com/servefirst-co",
+      href: "https://servefirst.careers.hibob.com/",
       target: "_blank",
     },
     {
